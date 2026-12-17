@@ -8,11 +8,11 @@
   :root {
     --bg: #f6f7f9; --panel: #ffffff; --text: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec;
     --accent: #2f6fde; --done: #8a94a3;
-    --critical: #c62828; --high: #e8590c; --medium: #b7791f; --low: #2f855a; --info: #5f6b7a;
+    --critical: #c62828; --high: #e8590c; --medium: #b7791f; --low: #2f855a; --info: #5f6b7a; --meme: #8e44ad;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #111418; --panel: #1a1e24; --text: #e6e9ee; --muted: #9aa5b4; --line: #2a3038;
-      --accent: #6b9bff; --done: #6b7480; --critical: #ff6b6b; --high: #ff9a4d; --medium: #f0c05a; --low: #5fd08f; --info: #9aa5b4; }
+      --accent: #6b9bff; --done: #6b7480; --critical: #ff6b6b; --high: #ff9a4d; --medium: #f0c05a; --low: #5fd08f; --info: #9aa5b4; --meme: #c77dff; }
   }
   * { box-sizing: border-box; }
   body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
@@ -52,6 +52,8 @@
   .badge { padding: 1px 7px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); }
   .badge.sev { color: var(--sev); border-color: var(--sev); font-weight: 600; text-transform: uppercase; letter-spacing: .02em; }
   .badge.claim { border-style: dashed; }
+  .badge.wsb { background: var(--meme); border-color: var(--meme); color: #fff; font-weight: 700; }
+  .item.meme { border-left-style: dashed; }
   .title { font-weight: 600; margin: 0; cursor: pointer; }
   .summary { margin: 4px 0 0; }
   .action { margin: 6px 0 0; padding: 6px 10px; background: var(--bg); border-radius: 6px; font-size: 14px; }
@@ -104,7 +106,7 @@
   ];
   const ui = { q: '', unreadOnly: true, flaggedOnly: false, cats: new Set(), tab: localStorage.getItem('itdaily.tab') || 'it' };
   const sectionOf = it => it.section || 'it';
-  const SEV_ORDER = { critical: 0, high: 1, medium: 2, low: 3, info: 4 };
+  const SEV_ORDER = { critical: 0, high: 1, medium: 2, low: 3, info: 4, meme: 5 };
   const CAT_LABEL = { vulnerability: 'Vulnerability', patch: 'Patch', breach: 'Breach', ai: 'AI', cloud: 'Cloud', industry: 'Industry', regulation: 'Regulation', tool: 'Tool',
     markets: 'Markets', macro: 'Macro', earnings: 'Earnings', deals: 'Deals', 'tech-stocks': 'Tech stocks', crypto: 'Crypto',
     release: 'Release', hardware: 'Hardware', platform: 'Platform', security: 'Security' };
@@ -139,11 +141,11 @@
     const done = !!state.read[it.id];
     const conf = it.confidence && it.confidence !== 'confirmed' ? `<span class="badge ${it.confidence}">${it.confidence === 'claim' ? 'unverified claim' : 'reported'}</span>` : '';
     const follow = it.followUpOf ? `<span class="badge">update</span>` : '';
-    return `<article class="item ${done ? 'done' : ''}" style="--sev: var(--${it.severity})" data-id="${esc(it.id)}">
+    return `<article class="item ${done ? 'done' : ''} ${it.severity === 'meme' ? 'meme' : ''}" style="--sev: var(--${it.severity})" data-id="${esc(it.id)}">
       <input type="checkbox" ${done ? 'checked' : ''} aria-label="Mark as looked into">
       <div class="body">
         <div class="meta">
-          <span class="badge sev">${esc(it.severity)}</span>
+          <span class="badge sev">${it.severity === 'meme' ? 'meme &#128640;' : esc(it.severity)}</span>${(it.tags || []).includes('wsb') ? '<span class="badge wsb" title="From r/wallstreetbets: crowd sentiment, not verified news">WSB</span>' : ''}
           <span class="badge">${esc(CAT_LABEL[it.category] || it.category)}</span>${conf}${follow}
           ${(it.cves || []).map(c => `<a class="badge cve" href="https://nvd.nist.gov/vuln/detail/${esc(c)}" target="_blank" rel="noopener">${esc(c)}</a>`).join('')}
           ${(it.tickers || []).map(t => `<span class="badge cve">${esc(t)}</span>`).join('')}

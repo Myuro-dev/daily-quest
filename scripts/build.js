@@ -13,7 +13,8 @@ const SECTIONS = {
   markets: ['markets', 'macro', 'earnings', 'deals', 'tech-stocks', 'crypto'],
   gaming: ['release', 'industry', 'hardware', 'platform', 'deals', 'security'],
 };
-const SEVERITIES = ['critical', 'high', 'medium', 'low', 'info'];
+const SEVERITIES = ['critical', 'high', 'medium', 'low', 'info', 'meme'];
+const isWsbUrl = u => /reddit\.com\/r\/wallstreetbets/i.test(u || '');
 const CONFIDENCE = ['confirmed', 'reported', 'claim'];
 
 const errors = [];
@@ -47,6 +48,14 @@ for (const file of files) {
     if (it.confidence && !CONFIDENCE.includes(it.confidence)) errors.push(`${where}: confidence must be one of ${CONFIDENCE.join(', ')}`);
     if (!Array.isArray(it.sources) || !it.sources.length) errors.push(`${where}: needs at least one source`);
     it.cves = it.cves || []; it.tags = it.tags || [];
+    // r/wallstreetbets: markets only, always tagged "wsb" with "meme" priority, never presented as confirmed.
+    const wsb = it.tags.includes('wsb') || it.severity === 'meme' || (it.sources || []).some(s => isWsbUrl(s.url));
+    if (wsb) {
+      if (it.section !== 'markets') errors.push(`${where}: WSB/meme items belong in the markets section`);
+      if (it.severity !== 'meme') errors.push(`${where}: WSB items must have severity "meme"`);
+      if (!it.tags.includes('wsb')) errors.push(`${where}: WSB items must include the "wsb" tag`);
+      if (it.confidence === 'confirmed') errors.push(`${where}: WSB items can't be "confirmed" (use "claim" or "reported")`);
+    }
 
     if (seenIds.has(it.id)) errors.push(`${where}: duplicate id (already used on ${seenIds.get(it.id)})`);
     seenIds.set(it.id, date);

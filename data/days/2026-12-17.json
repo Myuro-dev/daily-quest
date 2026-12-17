@@ -462,6 +462,44 @@
           "url": "https://mlq.ai/news/what-to-watch-thursday-dec-17-boe-and-ecb-decisions-micron-nike/"
         }
       ]
+    },
+    {
+      "id": "wsb-trending-2026-12-week51",
+      "section": "markets",
+      "category": "tech-stocks",
+      "severity": "meme",
+      "confidence": "reported",
+      "title": "WSB watch: chip stocks rule the subreddit again (NVDA, MU, AMD), with TSLA, ORCL and MSTR in tow",
+      "summary": "Going into this week, r/wallstreetbets chatter was led by AMD, Micron, Nvidia, Oracle, Tesla and MicroStrategy, so Tuesday's chip rebound landed with a crowd that was already all-in on semis. Last week's most-discussed names were GameStop, Nvidia, Broadcom, Micron and Tesla. Live trackers also show a lot of buzz about a pending Anthropic IPO. This is mention counts and crowd mood, not signals.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "NVDA",
+        "MU",
+        "AMD",
+        "TSLA",
+        "ORCL",
+        "MSTR",
+        "GME"
+      ],
+      "tags": [
+        "wsb",
+        "retail-sentiment"
+      ],
+      "sources": [
+        {
+          "title": "Squawk News / MT Newswires: Social Buzz, WallStreetBets stocks pre-bell",
+          "url": "https://squawknews.com/news/1062076-social-buzz-wallstreetbets-stocks-mostly-higher-pre-bell-tuesday-oracle-tesla-to-rise"
+        },
+        {
+          "title": "Benzinga: GameStop, Micron, Tesla and more, 5 stocks investors couldn't stop buzzing about",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64102569/gamestop-micron-tesla-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week"
+        },
+        {
+          "title": "AltIndex: Most-mentioned r/wallstreetbets tickers",
+          "url": "https://altindex.com/wallstreetbets"
+        }
+      ]
     }
   ]
 }

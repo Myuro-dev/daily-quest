@@ -48,6 +48,14 @@ The user reads it in `index.html` and ticks items off as they look into them.
 - **News only: never write buy/sell/hold recommendations or price targets as advice.** Leave `action` empty.
 - Severity = importance: high = market-moving (index swing over ~1%, central bank decision, mega-cap shock);
   medium = notable; info = good to know. Add `tickers` where relevant.
+- **r/wallstreetbets (WSB) is one of the sources**, kept clearly separate from real news:
+  - Add 1-2 WSB items per day (0 if nothing stands out): what's trending there, such as the most-hyped tickers,
+    viral YOLO/loss posts, squeeze talk, and the overall mood after big market moves.
+  - Every WSB item: `"section": "markets"`, `"severity": "meme"` (shown last, with a WSB badge), `"tags"` includes `"wsb"`,
+    `"confidence": "claim"` (or `"reported"` when mainstream media covers the WSB trend). The build script enforces this.
+  - Sources: the r/wallstreetbets posts themselves (reddit.com/r/wallstreetbets/...) or articles/trackers reporting
+    on WSB trends. Describe what people are saying in a neutral, slightly fun tone. It's crowd sentiment, not fact:
+    never use WSB claims as facts in normal items, and never frame them as advice.
 
 ## Gaming tab
 

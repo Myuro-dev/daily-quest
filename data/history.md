@@ -18,6 +18,7 @@ date | section | id | category | CVEs | title
 2026-12-17 | gaming | gaming-roundup-2026-12-week51 | industry | - | Week roundup: Pragmata passes 3M sold, Metroid Direct on Jan 7, Nintendo cracks down on eShop clones
 2026-12-17 | gaming | game-releases-2026-week51 | release | - | Out this week: Commandos: Origins, Yooka-Laylee Impossible Lair on Switch 2, Ravenswatch
 2026-12-17 | markets | boe-ecb-decisions-preview-2026-12-17 | macro | - | Bank of England and ECB decide today; markets price hikes to 4.25% and 2.75%
+2026-12-17 | markets | wsb-trending-2026-12-week51 | tech-stocks | - | WSB watch: chip stocks rule the subreddit again (NVDA, MU, AMD), with TSLA, ORCL and MSTR in tow
 2026-12-16 | it | iis-oob-cve-2026-105519 | vulnerability | CVE-2026-105519 | Microsoft IIS out-of-band fix for actively exploited flaw (CVE-2026-105519)
 2026-12-16 | it | exchange-zero-day-cve-2026-145693 | vulnerability | CVE-2026-145693 | Exchange Server zero-day still lacks a patch (CVE-2026-145693)
 2026-12-16 | it | patch-tuesday-2026-12 | patch | CVE-2026-139934 CVE-2026-20961 CVE-2026-135312 | December 2026 Patch Tuesday: ~1,300-1,541 CVEs, biggest ever
