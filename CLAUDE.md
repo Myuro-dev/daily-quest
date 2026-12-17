@@ -34,6 +34,10 @@ The user reads it in `index.html` and ticks items off as they look into them.
    Write `data/days/<today>.json` with roughly 6-15 IT items, 3-6 markets items and 3-6 gaming items. Quality over quantity: skip filler, rumors, and stock-market fluff.
    If it was a quiet day, fewer items is fine.
 5. Run `node scripts/build.js`. Fix any errors (they're usually duplicates) and re-run until it prints OK.
+6. Publish: the site is GitHub Pages from `main` of https://github.com/Myuro-dev/daily-quest
+   (live at https://myuro-dev.github.io/daily-quest/). Run `git pull --rebase`, then
+   `git add data` and `git commit -m "Digest <today>"` and `git push`. Only commit files under `data/` in the daily run.
+   If the push fails (e.g. expired GitHub login), keep the local commit and say so in the summary.
 
 ## Markets tab
 
