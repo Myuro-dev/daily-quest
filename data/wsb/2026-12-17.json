@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-17",
+ "fetched": "2026-12-17T08:58:55.870Z",
+ "source": "https://apewisdom.io/subreddit/wallstreetbets/",
+ "top": [
+  {
+   "rank": 1,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "mentions": 743,
+   "upvotes": 1762,
+   "rank24hAgo": 1,
+   "mentions24hAgo": 1071
+  },
+  {
+   "rank": 2,
+   "ticker": "SPY",
+   "name": "SPDR S&P 500 ETF Trust",
+   "mentions": 338,
+   "upvotes": 745,
+   "rank24hAgo": 2,
+   "mentions24hAgo": 546
+  },
+  {
+   "rank": 3,
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "mentions": 286,
+   "upvotes": 660,
+   "rank24hAgo": 5,
+   "mentions24hAgo": 133
+  },
+  {
+   "rank": 4,
+   "ticker": "QQQ",
+   "name": "Invesco QQQ ETF",
+   "mentions": 138,
+   "upvotes": 224,
+   "rank24hAgo": 3,
+   "mentions24hAgo": 217
+  },
+  {
+   "rank": 5,
+   "ticker": "AMD",
+   "name": "AMD",
+   "mentions": 81,
+   "upvotes": 183,
+   "rank24hAgo": 6,
+   "mentions24hAgo": 81
+  },
+  {
+   "rank": 6,
+   "ticker": "MSTR",
+   "name": "MicroStrategy",
+   "mentions": 64,
+   "upvotes": 105,
+   "rank24hAgo": 15,
+   "mentions24hAgo": 40
+  },
+  {
+   "rank": 7,
+   "ticker": "GOOG",
+   "name": "Alphabet (Google)",
+   "mentions": 58,
+   "upvotes": 155,
+   "rank24hAgo": 7,
+   "mentions24hAgo": 73
+  },
+  {
+   "rank": 8,
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "mentions": 45,
+   "upvotes": 133,
+   "rank24hAgo": 10,
+   "mentions24hAgo": 56
+  },
+  {
+   "rank": 9,
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "mentions": 42,
+   "upvotes": 131,
+   "rank24hAgo": 12,
+   "mentions24hAgo": 49
+  },
+  {
+   "rank": 10,
+   "ticker": "ET",
+   "name": "Energy Transfer Partners",
+   "mentions": 39,
+   "upvotes": 53,
+   "rank24hAgo": 14,
+   "mentions24hAgo": 41
+  },
+  {
+   "rank": 11,
+   "ticker": "SOXL",
+   "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+   "mentions": 34,
+   "upvotes": 75,
+   "rank24hAgo": 20,
+   "mentions24hAgo": 25
+  },
+  {
+   "rank": 12,
+   "ticker": "AM",
+   "name": "Antero Midstream",
+   "mentions": 32,
+   "upvotes": 67,
+   "rank24hAgo": 21,
+   "mentions24hAgo": 21
+  },
+  {
+   "rank": 13,
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "mentions": 27,
+   "upvotes": 86,
+   "rank24hAgo": 9,
+   "mentions24hAgo": 67
+  },
+  {
+   "rank": 14,
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "mentions": 26,
+   "upvotes": 52,
+   "rank24hAgo": 16,
+   "mentions24hAgo": 36
+  },
+  {
+   "rank": 15,
+   "ticker": "RKLB",
+   "name": "Rocket Lab USA",
+   "mentions": 23,
+   "upvotes": 52,
+   "rank24hAgo": 31,
+   "mentions24hAgo": 17
+  },
+  {
+   "rank": 16,
+   "ticker": "INTC",
+   "name": "Intel",
+   "mentions": 21,
+   "upvotes": 37,
+   "rank24hAgo": 29,
+   "mentions24hAgo": 16
+  },
+  {
+   "rank": 17,
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "mentions": 21,
+   "upvotes": 32,
+   "rank24hAgo": 13,
+   "mentions24hAgo": 48
+  },
+  {
+   "rank": 18,
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "mentions": 20,
+   "upvotes": 34,
+   "rank24hAgo": 4,
+   "mentions24hAgo": 143
+  },
+  {
+   "rank": 19,
+   "ticker": "IT",
+   "name": "Gartner",
+   "mentions": 19,
+   "upvotes": 81,
+   "rank24hAgo": 17,
+   "mentions24hAgo": 36
+  },
+  {
+   "rank": 20,
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "mentions": 18,
+   "upvotes": 53,
+   "rank24hAgo": 8,
+   "mentions24hAgo": 68
+  },
+  {
+   "rank": 21,
+   "ticker": "NBIS",
+   "name": "Nebius Group",
+   "mentions": 17,
+   "upvotes": 37,
+   "rank24hAgo": 22,
+   "mentions24hAgo": 21
+  },
+  {
+   "rank": 22,
+   "ticker": "CRWV",
+   "name": "CoreWeave",
+   "mentions": 13,
+   "upvotes": 17,
+   "rank24hAgo": 28,
+   "mentions24hAgo": 17
+  },
+  {
+   "rank": 23,
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "mentions": 13,
+   "upvotes": 20,
+   "rank24hAgo": 33,
+   "mentions24hAgo": 15
+  },
+  {
+   "rank": 24,
+   "ticker": "YOU",
+   "name": "CLEAR Secure",
+   "mentions": 13,
+   "upvotes": 37,
+   "rank24hAgo": 30,
+   "mentions24hAgo": 17
+  },
+  {
+   "rank": 25,
+   "ticker": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "mentions": 13,
+   "upvotes": 20,
+   "rank24hAgo": 18,
+   "mentions24hAgo": 36
+  }
+ ]
+}

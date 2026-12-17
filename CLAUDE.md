@@ -48,10 +48,16 @@ The user reads it in `index.html` and ticks items off as they look into them.
 - **News only: never write buy/sell/hold recommendations or price targets as advice.** Leave `action` empty.
 - Severity = importance: high = market-moving (index swing over ~1%, central bank decision, mega-cap shock);
   medium = notable; info = good to know. Add `tickers` where relevant.
-- **r/wallstreetbets (WSB)** is shown as a live box at the top of the Markets tab: `index.html` loads the hot / top-today /
-  new posts straight from Reddit in the visitor's browser. Reddit blocks AI access, so **the daily run adds no WSB items**
-  and must not try to reach reddit.com. (Fallback if the live box stops working: WSB items based on same-day mention
-  trackers, with `"severity": "meme"`, the `"wsb"` tag and `"confidence": "claim"`. The build script enforces those rules.)
+- **r/wallstreetbets (WSB)**: Reddit blocks AI access, so never try to reach reddit.com. Instead, every day run
+  `node scripts/wsb.js`. It pulls live r/wallstreetbets ticker-mention stats for the last 24h from ApeWisdom,
+  saves a snapshot to `data/wsb/<today>.json` (commit it with the rest of `data/`) and prints the top tickers and biggest climbers.
+  - Write 1 WSB item per day from that output (2 only if something wild is going on, like a squeeze or a ticker going from
+    nowhere to top 3). Say what the sub is hyped about: top names, big jumps or drops in mentions vs 24h ago, and how it ties to
+    the day's real market moves. Neutral, slightly fun tone. Use only the script's numbers.
+  - Every WSB item: `"section": "markets"`, `"severity": "meme"` (shown last, with a WSB badge), `"tags"` includes `"wsb"`,
+    `"confidence": "reported"`, source = the ApeWisdom page the script prints. The build script enforces this.
+  - It's crowd sentiment, not fact: never use it as a fact in normal items and never frame it as advice.
+  - If the script fails, skip the WSB item that day and mention it in the summary. Don't fall back to news articles about WSB.
 
 ## Gaming tab
 

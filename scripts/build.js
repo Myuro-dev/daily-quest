@@ -69,7 +69,8 @@ for (const file of files) {
       if (prev && prev.id !== follow && prev.date !== date) errors.push(`${where}: ${cve} already covered by ${prev.id} (${prev.date}). Set "followUpOf": "${prev.id}" if this is genuinely new info.`);
       if (!prev) seenCves.set(cve, { date, id: it.id });
     }
-    for (const s of it.sources || []) {
+    // WSB items cite the same live tracker page every day, so skip the repeated-URL warning for them.
+    if (!it.tags.includes('wsb')) for (const s of it.sources || []) {
       const prev = seenUrls.get(s.url);
       if (prev && prev.date !== date && prev.id !== follow) warnings.push(`${where}: source URL already used by ${prev.id} (${prev.date})`);
       if (!prev) seenUrls.set(s.url, { date, id: it.id });
