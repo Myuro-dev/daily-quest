@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT Daily - things to know</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1b1f24; --muted: #5f6b7a; --line: #e3e7ec;
+    --accent: #2f6fde; --done: #8a94a3;
+    --critical: #c62828; --high: #e8590c; --medium: #b7791f; --low: #2f855a; --info: #5f6b7a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111418; --panel: #1a1e24; --text: #e6e9ee; --muted: #9aa5b4; --line: #2a3038;
+      --accent: #6b9bff; --done: #6b7480; --critical: #ff6b6b; --high: #ff9a4d; --medium: #f0c05a; --low: #5fd08f; --info: #9aa5b4; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  header { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+  .top { display: flex; align-items: center; gap: 16px; padding: 12px 0 8px; flex-wrap: wrap; }
+  h1 { font-size: 18px; margin: 0; }
+  .progress { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 13px; }
+  .bar { flex: 1; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+  .controls { display: flex; gap: 8px; padding-bottom: 10px; flex-wrap: wrap; align-items: center; }
+  input[type=search] { flex: 1; min-width: 160px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); font: inherit; }
+  .chip, button { font: inherit; font-size: 13px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.plain { border-radius: 6px; }
+  .tabs { display: flex; gap: 4px; margin-bottom: -1px; }
+  .tab { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 14px; border: 1px solid transparent; border-bottom: 0;
+         border-radius: 8px 8px 0 0; background: none; color: var(--muted); cursor: pointer; }
+  .tab[aria-selected=true] { background: var(--bg); border-color: var(--line); color: var(--text); }
+  .tab .n { display: inline-block; min-width: 20px; margin-left: 6px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 11px; line-height: 18px; }
+  .tab .n:empty { display: none; }
+  main { padding: 16px 0 60px; }
+  .day { margin-bottom: 28px; }
+  .day-head { display: flex; align-items: baseline; gap: 12px; margin: 0 0 4px; }
+  .day-head h2 { font-size: 16px; margin: 0; }
+  .day-head .count { color: var(--muted); font-size: 13px; }
+  .day-head button { margin-left: auto; }
+  .headline { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+  .item { display: grid; grid-template-columns: 28px 1fr; gap: 6px 10px; background: var(--panel); border: 1px solid var(--line);
+          border-left: 4px solid var(--sev); border-radius: 8px; padding: 12px 14px; margin-bottom: 8px; }
+  .item input[type=checkbox] { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--accent); cursor: pointer; }
+  .item.done { border-left-color: var(--line); }
+  .item.done .title, .item.done .summary { color: var(--done); }
+  .item.done .title { text-decoration: line-through; }
+  .item.done .body > :not(.meta):not(.title) { display: none; }
+  .meta { display: flex; gap: 6px; flex-wrap: wrap; font-size: 12px; margin-bottom: 2px; }
+  .badge { padding: 1px 7px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); }
+  .badge.sev { color: var(--sev); border-color: var(--sev); font-weight: 600; text-transform: uppercase; letter-spacing: .02em; }
+  .badge.claim { border-style: dashed; }
+  .title { font-weight: 600; margin: 0; cursor: pointer; }
+  .summary { margin: 4px 0 0; }
+  .action { margin: 6px 0 0; padding: 6px 10px; background: var(--bg); border-radius: 6px; font-size: 14px; }
+  .action b { color: var(--accent); }
+  .links { margin: 6px 0 0; font-size: 13px; display: flex; gap: 4px 14px; flex-wrap: wrap; }
+  .links a { color: var(--accent); text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  .cve { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+  .flag { background: none; border: 0; padding: 0 2px; font-size: 15px; color: var(--muted); cursor: pointer; }
+  .flag.on { color: #e0a800; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding-bottom: 30px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <h1>IT Daily</h1>
+      <div class="progress"><span id="progText"></span><div class="bar"><i id="progBar"></i></div></div>
+    </div>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search titles, tickers, CVEs, tags...">
+      <button class="chip" id="unreadOnly" aria-pressed="true">Unread only</button>
+      <button class="chip" id="flaggedOnly" aria-pressed="false">&#9733; Flagged</button>
+      <span id="cats"></span>
+    </div>
+    <nav class="tabs" role="tablist" id="tabs"></nav>
+  </div>
+</header>
+<main class="wrap" id="list"></main>
+<footer class="wrap">
+  <span id="gen"></span> &middot;
+  <button class="plain" id="exportBtn">Export read state</button>
+  <button class="plain" id="importBtn">Import</button>
+  <input type="file" id="importFile" accept="application/json" hidden>
+</footer>
+
+<script src="data/digest.js"></script>
+<script>
+(() => {
+  const KEY = 'itdaily.state.v1';
+  const data = window.DIGEST || { days: [] };
+  const state = Object.assign({ read: {}, flagged: {} }, JSON.parse(localStorage.getItem(KEY) || '{}'));
+  const save = () => localStorage.setItem(KEY, JSON.stringify(state));
+  const TABS = [
+    { id: 'it', label: 'IT & Security' },
+    { id: 'markets', label: 'Markets' },
+    { id: 'gaming', label: 'Gaming' },
+  ];
+  const ui = { q: '', unreadOnly: true, flaggedOnly: false, cats: new Set(), tab: localStorage.getItem('itdaily.tab') || 'it' };
+  const sectionOf = it => it.section || 'it';
+  const SEV_ORDER = { critical: 0, high: 1, medium: 2, low: 3, info: 4 };
+  const CAT_LABEL = { vulnerability: 'Vulnerability', patch: 'Patch', breach: 'Breach', ai: 'AI', cloud: 'Cloud', industry: 'Industry', regulation: 'Regulation', tool: 'Tool',
+    markets: 'Markets', macro: 'Macro', earnings: 'Earnings', deals: 'Deals', 'tech-stocks': 'Tech stocks', crypto: 'Crypto',
+    release: 'Release', hardware: 'Hardware', platform: 'Platform', security: 'Security' };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+  // Category chips from data
+  function renderChrome() {
+    const allItems = data.days.flatMap(d => d.items);
+    $('tabs').innerHTML = TABS.map(t => {
+      const unread = allItems.filter(i => sectionOf(i) === t.id && !state.read[i.id]).length;
+      return `<button class="tab" role="tab" data-tab="${t.id}" aria-selected="${ui.tab === t.id}">${t.label}<span class="n">${unread || ''}</span></button>`;
+    }).join('');
+    const cats = [...new Set(allItems.filter(i => sectionOf(i) === ui.tab).map(i => i.category))];
+    $('cats').innerHTML = cats.map(c => `<button class="chip" data-cat="${c}" aria-pressed="${ui.cats.has(c)}">${CAT_LABEL[c] || c}</button>`).join(' ');
+  }
+
+  function matches(it) {
+    if (sectionOf(it) !== ui.tab) return false;
+    if (ui.unreadOnly && state.read[it.id]) return false;
+    if (ui.flaggedOnly && !state.flagged[it.id]) return false;
+    if (ui.cats.size && !ui.cats.has(it.category)) return false;
+    if (ui.q) {
+      const hay = [it.title, it.summary, it.action, ...(it.cves || []), ...(it.tags || [])].join(' ').toLowerCase();
+      if (!ui.q.split(/\s+/).every(w => hay.includes(w))) return false;
+    }
+    return true;
+  }
+
+  function itemHtml(it) {
+    const done = !!state.read[it.id];
+    const conf = it.confidence && it.confidence !== 'confirmed' ? `<span class="badge ${it.confidence}">${it.confidence === 'claim' ? 'unverified claim' : 'reported'}</span>` : '';
+    const follow = it.followUpOf ? `<span class="badge">update</span>` : '';
+    return `<article class="item ${done ? 'done' : ''}" style="--sev: var(--${it.severity})" data-id="${esc(it.id)}">
+      <input type="checkbox" ${done ? 'checked' : ''} aria-label="Mark as looked into">
+      <div class="body">
+        <div class="meta">
+          <span class="badge sev">${esc(it.severity)}</span>
+          <span class="badge">${esc(CAT_LABEL[it.category] || it.category)}</span>${conf}${follow}
+          ${(it.cves || []).map(c => `<a class="badge cve" href="https://nvd.nist.gov/vuln/detail/${esc(c)}" target="_blank" rel="noopener">${esc(c)}</a>`).join('')}
+          ${(it.tickers || []).map(t => `<span class="badge cve">${esc(t)}</span>`).join('')}
+          <button class="flag ${state.flagged[it.id] ? 'on' : ''}" title="Flag for follow-up">&#9733;</button>
+        </div>
+        <p class="title">${esc(it.title)}</p>
+        <p class="summary">${esc(it.summary)}</p>
+        ${it.action ? `<p class="action"><b>Do:</b> ${esc(it.action)}</p>` : ''}
+        <p class="links">${(it.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} &#8599;</a>`).join('')}</p>
+      </div></article>`;
+  }
+
+  function render() {
+    renderChrome();
+    const inTab = i => sectionOf(i) === ui.tab;
+    const all = data.days.flatMap(d => d.items).filter(inTab);
+    const readCount = all.filter(i => state.read[i.id]).length;
+    $('progText').textContent = `${readCount} / ${all.length} looked into`;
+    $('progBar').style.width = all.length ? (100 * readCount / all.length) + '%' : 0;
+
+    const html = data.days.map(day => {
+      const items = day.items.filter(matches).sort((a, b) => SEV_ORDER[a.severity] - SEV_ORDER[b.severity]);
+      if (!items.length) return '';
+      const dayItems = day.items.filter(inTab);
+      const unread = dayItems.filter(i => !state.read[i.id]).length;
+      const headline = (day.headlines && day.headlines[ui.tab]) || (ui.tab === 'it' ? day.headline : '');
+      return `<section class="day" data-date="${day.date}">
+        <div class="day-head"><h2>${fmtDate(day.date)}</h2><span class="count">${unread} unread of ${dayItems.length}</span>
+          ${unread ? `<button class="plain" data-markday="${day.date}">Mark day read</button>` : ''}</div>
+        ${headline ? `<p class="headline">${esc(headline)}</p>` : ''}
+        ${items.map(itemHtml).join('')}
+      </section>`;
+    }).join('');
+    $('list').innerHTML = html || `<div class="empty">${all.length ? 'All caught up. Nothing matches the current filters.' : 'Nothing in this tab yet. It fills in with the next daily update.'}</div>`;
+    $('gen').textContent = data.generated ? `Last updated ${new Date(data.generated).toLocaleString()}` : '';
+  }
+
+  $('list').addEventListener('click', e => {
+    const art = e.target.closest('.item');
+    const md = e.target.dataset.markday;
+    if (md) { data.days.find(d => d.date === md).items.filter(i => sectionOf(i) === ui.tab).forEach(i => state.read[i.id] = Date.now()); save(); return render(); }
+    if (!art) return;
+    const id = art.dataset.id;
+    if (e.target.matches('input[type=checkbox]')) {
+      if (e.target.checked) state.read[id] = Date.now(); else delete state.read[id];
+      save();
+      // Let the user see the check before the item disappears in unread-only mode
+      setTimeout(render, ui.unreadOnly && e.target.checked ? 450 : 0);
+    } else if (e.target.matches('.flag')) {
+      if (state.flagged[id]) delete state.flagged[id]; else state.flagged[id] = Date.now();
+      save(); render();
+    } else if (e.target.matches('.title') && art.classList.contains('done')) {
+      art.classList.remove('done'); // peek at a read item without unchecking it
+    }
+  });
+  $('tabs').addEventListener('click', e => {
+    const t = e.target.closest('[data-tab]'); if (!t) return;
+    ui.tab = t.dataset.tab; ui.cats.clear(); localStorage.setItem('itdaily.tab', ui.tab); render(); window.scrollTo(0, 0);
+  });
+  $('q').addEventListener('input', e => { ui.q = e.target.value.trim().toLowerCase(); render(); });
+  const toggle = (btn, key) => btn.addEventListener('click', () => { ui[key] = !ui[key]; btn.setAttribute('aria-pressed', ui[key]); render(); });
+  toggle($('unreadOnly'), 'unreadOnly'); toggle($('flaggedOnly'), 'flaggedOnly');
+  $('cats').addEventListener('click', e => {
+    const c = e.target.dataset.cat; if (!c) return;
+    ui.cats.has(c) ? ui.cats.delete(c) : ui.cats.add(c);
+    e.target.setAttribute('aria-pressed', ui.cats.has(c)); render();
+  });
+  $('exportBtn').addEventListener('click', () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 1)], { type: 'application/json' }));
+    a.download = `it-daily-state-${new Date().toISOString().slice(0, 10)}.json`; a.click();
+  });
+  $('importBtn').addEventListener('click', () => $('importFile').click());
+  $('importFile').addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    const s = JSON.parse(await f.text());
+    Object.assign(state.read, s.read || {}); Object.assign(state.flagged, s.flagged || {});
+    save(); render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

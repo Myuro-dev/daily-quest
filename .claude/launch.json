@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "it-daily",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "http-server", "-a", "127.0.0.1", "-p", "8471", "-c-1", "."],
+      "port": 8471
+    }
+  ]
+}

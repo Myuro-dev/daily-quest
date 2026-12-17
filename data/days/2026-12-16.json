@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-16",
+  "headline": "IIS out-of-band patch under active exploitation, Exchange zero-day still unpatched, record Patch Tuesday",
+  "items": [
+    {
+      "id": "iis-oob-cve-2026-105519",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "Microsoft IIS out-of-band fix for actively exploited flaw (CVE-2026-105519)",
+      "summary": "Microsoft shipped an out-of-band security update on Dec 10 for a Critical IIS vulnerability and says it is aware of active exploitation. It was released outside the normal Patch Tuesday cycle, which signals urgency.",
+      "action": "Inventory internet-facing IIS servers and apply the OOB update now; check IIS logs for anomalies since early December.",
+      "cves": ["CVE-2026-105519"],
+      "tags": ["microsoft", "iis", "windows-server", "exploited"],
+      "sources": [
+        { "title": "MSRC: Customer guidance for the out-of-band IIS update", "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519" }
+      ]
+    },
+    {
+      "id": "exchange-zero-day-cve-2026-145693",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "Exchange Server zero-day still lacks a patch (CVE-2026-145693)",
+      "summary": "An actively exploited Exchange (OWA) spoofing/XSS flaw, CVSS 9.3, was added to CISA KEV on Dec 7. December Patch Tuesday did not include a permanent fix; Microsoft's mitigation must stay in place.",
+      "action": "Confirm Microsoft's mitigation is applied on all on-prem Exchange servers and keep watching for the actual patch.",
+      "cves": ["CVE-2026-145693"],
+      "tags": ["microsoft", "exchange", "owa", "exploited", "kev", "unpatched"],
+      "sources": [
+        { "title": "SecurityWeek: December patches fix 1,300 flaws but not the Exchange zero-day", "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/" }
+      ]
+    },
+    {
+      "id": "patch-tuesday-2026-12",
+      "category": "patch",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "December 2026 Patch Tuesday: ~1,300-1,541 CVEs, biggest ever",
+      "summary": "Released Dec 8. Counts vary by tally (Mariner Linux kernel fixes inflate some). Exploited: Azure API Management CVE-2026-139934 (used to steal API credentials/secrets) and the Exchange flaw above. Publicly disclosed: Entra Connect Sync privilege escalation CVE-2026-20961 (on-prem write access -> Entra tenant admin) and Windows Narrator EoP CVE-2026-135312. A Kerberos RCE affecting every server is also highlighted.",
+      "action": "Prioritise Kerberos RCE + Critical RCEs on servers; patch Entra Connect Sync hosts; if you use Azure APIM, rotate API keys/secrets even though the service-side fix is in.",
+      "cves": ["CVE-2026-139934", "CVE-2026-20961", "CVE-2026-135312"],
+      "tags": ["microsoft", "patch-tuesday", "azure", "entra", "kerberos"],
+      "sources": [
+        { "title": "BleepingComputer: December 2026 Patch Tuesday fixes 1,541 flaws, four zero days", "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/" },
+        { "title": "JetPatch: Unpatched Exchange zero-day and a Kerberos RCE on every server", "url": "https://jetpatch.com/blog/patch-management/microsoft-december-2026-patch-tuesday/" }
+      ]
+    },
+    {
+      "id": "dotnet-framework-cve-2026-142748",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "reported",
+      "title": ".NET Framework flaw exploited, added to CISA KEV (CVE-2026-142748)",
+      "summary": "The Dec 8 .NET update fixes an actively exploited .NET Framework vulnerability; CISA added it to KEV on Dec 9 (per aggregator).",
+      "action": "Make sure the December .NET Framework cumulative update is deployed alongside the OS patches.",
+      "cves": ["CVE-2026-142748"],
+      "tags": ["microsoft", "dotnet", "exploited", "kev"],
+      "sources": [
+        { "title": "CVE Brief - December 9, 2026", "url": "https://cvebrief.com/archive/2026/12/09/" }
+      ]
+    },
+    {
+      "id": "fortinet-fortimanager-cve-2026-147577",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "reported",
+      "title": "FortiManager / FortiAnalyzer auth bypass exploited (CVE-2026-147577, CVSS 9.8)",
+      "summary": "Fortinet warned on Dec 9 that attackers are exploiting an authentication bypass that can let unauthenticated attackers execute code.",
+      "action": "Patch FortiManager/FortiAnalyzer, make sure management interfaces are not internet-exposed, and review for IoCs.",
+      "cves": ["CVE-2026-147577"],
+      "tags": ["fortinet", "network", "exploited"],
+      "sources": [
+        { "title": "CVE Brief - December 9, 2026", "url": "https://cvebrief.com/archive/2026/12/09/" }
+      ]
+    },
+    {
+      "id": "cisco-seg-cve-2026-131530",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "reported",
+      "title": "Cisco Secure Email Gateway exploited, KEV with 3-day deadline (CVE-2026-131530)",
+      "summary": "Cisco confirmed in-the-wild exploitation; CISA added it to KEV on Dec 9 with an unusually short three-day remediation deadline.",
+      "action": "If you run Cisco SEG/ESA, apply the fix or vendor mitigation now.",
+      "cves": ["CVE-2026-131530"],
+      "tags": ["cisco", "email", "exploited", "kev"],
+      "sources": [
+        { "title": "CVE Brief - December 9, 2026", "url": "https://cvebrief.com/archive/2026/12/09/" }
+      ]
+    },
+    {
+      "id": "vite-dev-server-rce-cve-2026-140097",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "reported",
+      "title": "Vite dev server unauthenticated RCE now in KEV (CVE-2026-140097)",
+      "summary": "A critical flaw in Vite development servers allows unauthenticated remote code execution via virtual module injection. Added to CISA KEV on Dec 11, so it's being exploited.",
+      "action": "Update Vite in your front-end projects; never expose dev servers (--host) on untrusted networks.",
+      "cves": ["CVE-2026-140097"],
+      "tags": ["vite", "javascript", "dev-tools", "supply-chain", "kev"],
+      "sources": [
+        { "title": "CVE Brief - December 11, 2026", "url": "https://cvebrief.com/archive/2026/12/11/" }
+      ]
+    },
+    {
+      "id": "chrome-stable-2026-12-08",
+      "category": "patch",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Chrome Dec 8 update: 273 security fixes, 6 critical",
+      "summary": "Big Chrome stable release (desktop + Android) with memory-safety fixes in graphics, audio and media components. No exploited zero-day mentioned for this release.",
+      "action": "Make sure managed browsers have restarted onto the latest Chrome/Edge build.",
+      "cves": [],
+      "tags": ["google", "chrome", "browser"],
+      "sources": [
+        { "title": "Malwarebytes: Chrome update fixes six critical vulnerabilities", "url": "https://malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities" }
+      ]
+    },
+    {
+      "id": "breaches-nestle-lges-astrazeneca-2026-12",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "reported",
+      "title": "Breach roundup: Nestle confirms intrusion, LG Energy Solution halts 15 plants, AstraZeneca claim",
+      "summary": "Nestle confirmed unauthorised access to employee, consumer and partner records on Dec 10 (group 'Emperador' claims 51 GB, demands $80M). LG Energy Solution stopped production at all 15 plants after a cyberattack. Hackers claim data on 751k AstraZeneca patients (unverified). Everest claims 11 new victims.",
+      "action": "Awareness: expect Nestle/AstraZeneca-themed phishing. Leak-site claims are unverified until confirmed.",
+      "cves": [],
+      "tags": ["ransomware", "breach", "manufacturing", "healthcare"],
+      "sources": [
+        { "title": "Kaseya: The Week in Breach News, Dec 09 2026", "url": "https://www.kaseya.com/blog/the-week-in-breach-news-12-09-26/" },
+        { "title": "SharkStriker: Top data breaches of December 2026", "url": "https://sharkstriker.com/blog/data-breaches-in-december-2026/" }
+      ]
+    },
+    {
+      "id": "ai-agents-skydive-gemini-2026-12",
+      "category": "ai",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "AI agents push into computer control: OpenAI 'Skydive' and Gemini agent that makes calls/purchases",
+      "summary": "OpenAI launched Skydive, a voice/text-driven computer-use tool for ChatGPT Pro and Business on macOS. Google added agentic features to Gemini Live and a personal Gemini agent that can place US phone calls and make purchases.",
+      "action": "Worth thinking about: policy for AI agents that control desktops / spend money on corporate devices.",
+      "cves": [],
+      "tags": ["openai", "google", "ai-agents"],
+      "sources": [
+        { "title": "Techmeme, Dec 14 2026", "url": "https://www.techmeme.com/261214/p50" }
+      ]
+    },
+    {
+      "id": "uk-cma-meta-whatsapp-ai-agents",
+      "category": "industry",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "UK CMA orders Meta to keep rival AI agents on WhatsApp",
+      "summary": "Interim order from the UK competition regulator stops Meta from locking third-party AI assistants out of WhatsApp while it investigates.",
+      "action": "",
+      "cves": [],
+      "tags": ["meta", "regulation", "uk", "ai"],
+      "sources": [
+        { "title": "Techmeme, Dec 14 2026", "url": "https://www.techmeme.com/261214/p46" }
+      ]
+    },
+    {
+      "id": "apple-delays-siri-recap-ios-27-3",
+      "category": "industry",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "Apple delays Siri Recap & Live Rewind over privacy concerns; iOS 27.3 out",
+      "summary": "Features promised for this year are pushed back. iOS 27.3 has been released.",
+      "action": "Update managed iPhones to iOS 27.3 via MDM when validated.",
+      "cves": [],
+      "tags": ["apple", "ios", "privacy"],
+      "sources": [
+        { "title": "Techmeme, Dec 14 2026", "url": "https://www.techmeme.com/261214/p42" }
+      ]
+    },
+    {
+      "id": "funding-clickhouse-perplexity-2026-12",
+      "category": "industry",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "Money moves: ClickHouse $500M at $25.5B, Perplexity at $35B, Monzo $500M",
+      "summary": "ClickHouse raised a $500M Series E; Perplexity reportedly closed a round with Nvidia backing at a $35B valuation; Monzo raised $500M at $9.4B.",
+      "action": "",
+      "cves": [],
+      "tags": ["funding", "databases", "ai"],
+      "sources": [
+        { "title": "Techmeme, Dec 14 2026", "url": "https://www.techmeme.com/261214/p45" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-17",
+  "headline": "CISA adds 22 exploited flaws to KEV with a Dec 19 deadline (Cisco ASA/FTD CVSS 10, Windows HTTP.sys 'IIS2Bleed'); Yotpo supplier breach hits Finnish brands",
+  "headlines": {
+    "markets": "Chips lead a sharp Wall Street rebound after a rough December; Fed's hawkish hike still hangs over markets",
+    "gaming": "EVE Online breach links characters to real identities; Steam Winter Sale starts today"
+  },
+  "items": [
+    {
+      "id": "cisa-kev-22-additions-2026-12-16",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "CISA adds 22 exploited flaws to KEV in one day; 18 due by Dec 19 (SAP NetWeaver, FortiWeb, F5 BIG-IP, Veeam VSPC and more)",
+      "summary": "On Dec 16 CISA added 22 actively exploited vulnerabilities to its KEV catalog, giving federal agencies until Dec 19 for 18 of them. Besides the Cisco ASA/FTD and Windows HTTP.sys bugs (separate items), the batch includes SAP NetWeaver AS ABAP (CVE-2026-120017), Fortinet FortiWeb path traversal (CVE-2026-142383, CVSS 9.8, listed although Fortinet's advisory still said not exploited), F5 BIG-IP iControl REST command execution for Manager-role users (CVE-2026-41225), and two Veeam Service Provider Console flaws (CVE-2026-58073 CVSS 9.8, CVE-2026-58072). Chromium, Adobe Experience Manager, Grafana, Next.js, Argo CD, Liferay, Zyxel and Claris FileMaker entries are also in the batch.",
+      "action": "Go through the Dec 16 KEV list against your inventory. Prioritise internet-facing SAP NetWeaver, FortiWeb, BIG-IP management interfaces and Veeam VSPC (upgrade to 9.3.0.35057+ per KB4893). Treat FortiWeb as possibly compromised and check for unknown admin accounts.",
+      "cves": [
+        "CVE-2026-120017",
+        "CVE-2026-142383",
+        "CVE-2026-41225",
+        "CVE-2026-58073",
+        "CVE-2026-58072"
+      ],
+      "tags": [
+        "cisa-kev",
+        "sap",
+        "fortinet",
+        "f5",
+        "veeam"
+      ],
+      "sources": [
+        {
+          "title": "CISA: CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "SecurityOnline: CISA Adds 22 Exploited Flaws to KEV: Cisco ASA, SAP",
+          "url": "https://securityonline.info/cisa-kev-catalog-22-exploited-flaws-cisco-sap-fortiweb/"
+        },
+        {
+          "title": "Sophos: SAP NetWeaver AS ABAP vulnerability (CVE-2026-120017) in active exploitation",
+          "url": "https://www.sophos.com/en-us/vulnerability-advisories/cve-2026-120017"
+        },
+        {
+          "title": "Threadlinqs: CISA KEV 2026-12-16 adds 22 flaws",
+          "url": "https://intel.threadlinqs.com/threat/TL-2026-8571"
+        }
+      ]
+    },
+    {
+      "id": "cisco-asa-ftd-cve-2026-131524",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "Cisco ASA / FTD max-severity VPN flaw exploited to run code as root (CVE-2026-131524)",
+      "summary": "Cisco warns that a maximum-severity remote code execution bug in Secure Firewall ASA and FTD software is being exploited; its PSIRT became aware of attacks in November. There are no workarounds. CISA put it in the Dec 16 KEV batch with a Dec 19 deadline. Edge firewalls/VPNs are a favourite initial-access target, so this matters for almost every enterprise running Cisco perimeter gear.",
+      "action": "Upgrade ASA/FTD to a fixed release now (use Cisco's Software Checker). If VPN services are exposed and you were unpatched, hunt for compromise per Cisco's guidance.",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "tags": [
+        "cisco",
+        "asa",
+        "ftd",
+        "vpn",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer: Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+          "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks"
+        },
+        {
+          "title": "Rescana: Cisco Secure Firewall ASA and FTD VPN flaw exploited to run code as root",
+          "url": "https://www.rescana.com/post/cisco-secure-firewall-asa-ftd-cve-2026-131524-vpn-flaw-exploited-to-run-code-as-root-upgrade-now"
+        },
+        {
+          "title": "The Terminal: CISA KEV adds 22 flaws, 18 due Dec. 19, incl. Cisco ASA 10.0",
+          "url": "https://theterminal.space/security/cisa-kev-22-additions-three-day-deadline-cisco-asa-10-0"
+        }
+      ]
+    },
+    {
+      "id": "windows-httpsys-iis2bleed-cve-2026-145705",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Windows HTTP.sys 'IIS2Bleed' memory leak now exploited, added to KEV (CVE-2026-145705)",
+      "summary": "An out-of-bounds read in HTTP.sys, the kernel HTTP driver behind IIS, was fixed in the Dec 8 Patch Tuesday and is now confirmed exploited; CISA added it on Dec 16 with a Dec 19 deadline. It is only CVSS 7.5, but it lands on the same IIS servers already hit by the IIS out-of-band zero-day and the NemesIIS .NET bug this month, so memory disclosure from IIS is a realistic step in those attack chains.",
+      "action": "Confirm the December 2026 cumulative update is installed on every Windows Server running IIS or other HTTP.sys listeners; prioritise internet-facing ones.",
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "tags": [
+        "microsoft",
+        "windows-server",
+        "iis",
+        "http.sys",
+        "cisa-kev"
+      ],
+      "sources": [
+        {
+          "title": "WindowsForum: CISA adds IIS2Bleed and 21 other exploited flaws to KEV",
+          "url": "https://windowsforum.com/news/cisa-adds-iis2bleed-and-21-other-exploited-flaws-to-kev-patch-windows-servers.457275/"
+        },
+        {
+          "title": "Mallory: CISA expands KEV catalog with 22 exploited flaws and a new Windows HTTP.sys bug",
+          "url": "https://mallory.ai/stories/01a28154-e287-7139-8fea-a2e2b545c163"
+        }
+      ]
+    },
+    {
+      "id": "windows-hello-december-update-fix-2026-12",
+      "category": "patch",
+      "severity": "low",
+      "confidence": "confirmed",
+      "title": "Microsoft fixes Windows Hello sign-in problems caused by December 2026 updates",
+      "summary": "Microsoft has resolved a known issue in which Windows Hello sign-in failed or misbehaved after installing the December 2026 security updates. Useful if helpdesk tickets about PIN/biometric sign-in spiked after Patch Tuesday.",
+      "action": "If users reported Windows Hello issues after the December update, check the Windows release health entry and make sure the fix has reached affected devices.",
+      "cves": [],
+      "tags": [
+        "microsoft",
+        "windows",
+        "windows-hello",
+        "known-issue"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer: Microsoft fixes Windows Hello issues caused by December updates",
+          "url": "https://bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates"
+        }
+      ]
+    },
+    {
+      "id": "finland-supplier-breaches-yotpo-callwaves-2026-12",
+      "category": "breach",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Finland: Yotpo supplier breach hits Lumene, Reima, Novita and others; energy firms' call-centre contractor also breached",
+      "summary": "Marketing/reviews platform Yotpo confirmed on Dec 13 that an attacker downloaded data from an internal system. Finnish brands including Lumene, Novita, Ruohonjuuri, Suomalainen Kirjakauppa, Reima and Kalevala Koru have told customers names, emails and in some cases phone numbers may be exposed (no cards or passwords); Barnes & Noble and Brown Thomas are also affected abroad. Separately, outsourced customer-service firm Call Waves Solutions Finland was breached on Dec 11, and Helen, Oulun Energia and Keravan Energia have notified customers. Finnish Customs also reported an AI-assisted intrusion into two image banks.",
+      "action": "Expect targeted phishing (and, per Kaleva, possibly deepfake calls) aimed at customers of these brands. Check whether your organisation uses Yotpo or Call Waves and whether any keys or integrations need rotating.",
+      "cves": [],
+      "tags": [
+        "finland",
+        "yotpo",
+        "supply-chain",
+        "helen",
+        "lumene"
+      ],
+      "sources": [
+        {
+          "title": "Kaleva: Useiden suomalaisyritysten asiakastietoja on vuotanut",
+          "url": "https://www.kaleva.fi/useiden-suomalaisyritysten-asiakastietoja-on-vuota/13811008"
+        },
+        {
+          "title": "Yotpo: Notice of security incident",
+          "url": "https://www.yotpo.com/blog/notice-of-security-incident.md"
+        },
+        {
+          "title": "Daily Northern: Energy companies' customer service contractor hit by data breach",
+          "url": "https://www.dailynorthern.com/42674/energy-companies-customer-service-contractor-hit-by-data-breach/"
+        },
+        {
+          "title": "Daily Northern: Data breach hits more Finnish companies",
+          "url": "https://www.dailynorthern.com/42632/data-breach-hits-more-finnish-companies/"
+        }
+      ]
+    },
+    {
+      "id": "alberta-government-azur-breach-2026-12",
+      "category": "breach",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "Alberta government cyberattack: 'Azur' group claims 523 GB from Azure storage; province now says some personal data accessed",
+      "summary": "A criminal group claims it stole 523 GB of Government of Alberta data, 415 GB of it from 26 Azure storage accounts (HR, finance, wildfire and aviation records). The province first said there was no evidence of a breach and took some systems offline; a later report says it has confirmed some residents' personal information was accessed. A reminder of how exposed cloud storage accounts get mass-exfiltrated.",
+      "action": "Review Azure Storage accounts for public network access, shared-key/SAS usage and missing logging; prefer Entra ID auth and private endpoints.",
+      "cves": [],
+      "tags": [
+        "azure",
+        "canada",
+        "government",
+        "data-theft"
+      ],
+      "sources": [
+        {
+          "title": "BNN Bloomberg: 'No evidence of data breach': Alberta minister responds to government data theft claims",
+          "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
+        },
+        {
+          "title": "BreachNews: Alberta confirms cyberattack accessed some residents' personal information",
+          "url": "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/"
+        }
+      ]
+    },
+    {
+      "id": "eu-ai-act-nis2-december-2026-updates",
+      "category": "regulation",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "EU: AI Act ban on 'nudification' apps now in force; NIS2 incident-reporting template consultation closes Dec 22",
+      "summary": "A new AI Act prohibition on AI nudification apps, added by the AI Omnibus, has applied since Dec 2, 2026, the same day the transition period for machine-readable marking of AI-generated content from older generative systems ended. Under NIS2, the Commission's consultation on common incident-reporting templates closes on Dec 22. The GDPR changes in the Digital Omnibus (including a possible 96-hour window for high-risk breach notices) are still being negotiated; 72 hours still applies.",
+      "action": "If you report NIS2 incidents, review the draft templates before Dec 22. Keep breach notification processes on the 72-hour GDPR clock.",
+      "cves": [],
+      "tags": [
+        "eu",
+        "ai-act",
+        "nis2",
+        "gdpr"
+      ],
+      "sources": [
+        {
+          "title": "European Commission: AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+        },
+        {
+          "title": "Kemp IT Law: Tech Law Developments - December 2026",
+          "url": "https://kempitlaw.com/insights/tech-law-developments-december-2026/"
+        },
+        {
+          "title": "Bright Defense: EU AI Act enforcement - Dec 2026 rules and 2027-2028 deadlines",
+          "url": "https://www.brightdefense.com/news/eu-ai-act-delay-keeps-2026-compliance-pressure/"
+        }
+      ]
+    },
+    {
+      "id": "ai-roundup-2026-12-16",
+      "category": "ai",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "AI roundup: Anthropic says agents write 90%+ of accepted code changes; OpenAI, Microsoft, Nvidia, Notion push 'Interoperable Context'",
+      "summary": "Anthropic reported that its internal agents now outnumber staff and author over 90% of accepted changes to its main codebase, and its Economic Index estimates AI adds 0.3-1 percentage point a year to US labour productivity growth. OpenAI, Nvidia, Microsoft and Notion announced an effort to let knowledge bases, skills, plugins and instructions move between AI agents. Google released Gemini Decision 2, a model that returns probabilities for structured questions. Details come from AI news roundups.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "anthropic",
+        "openai",
+        "microsoft",
+        "google",
+        "agents"
+      ],
+      "sources": [
+        {
+          "title": "The Neuron: Everything that happened in AI today, December 16",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+        },
+        {
+          "title": "AI Weekly: AI News December 16, 2026",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-rebound-chips-2026-12-16",
+      "section": "markets",
+      "category": "markets",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Wall Street rebounds on Dec 16 as chipmakers rally: S&P 500 +1.17%, Nasdaq +1.48%",
+      "summary": "The S&P 500 closed at 6,974.08 and the Nasdaq at 23,448.50; the Dow added 0.43% to 47,916.42. Semiconductors led (SMH +5.5%, AMD +9%) after Trump told Xi the US would export more chips to China, plus a reported Micron-Apple deal. It follows a weak Tuesday when the Dow briefly turned negative for 2026; the Dow and Nasdaq had been down more than 6% in December before the bounce.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "SPX",
+        "IXIC",
+        "SMH",
+        "AMD",
+        "MU"
+      ],
+      "tags": [
+        "us-stocks",
+        "semiconductors",
+        "china"
+      ],
+      "sources": [
+        {
+          "title": "Portfolio Terminal: Stock market close Dec 16, 2026",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+        },
+        {
+          "title": "Eurasia Business News: Nasdaq jumps 1.5% as Micron-Apple deal sparks tech rebound",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      ]
+    },
+    {
+      "id": "fed-hike-2026-12-09",
+      "section": "markets",
+      "category": "macro",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Fed hikes 25 bp to 4.00-4.25% and signals two more hikes in 2027",
+      "summary": "On Dec 9 the FOMC voted 12-0 for its second hike of the year under Chair Kevin Warsh. The dot plot now shows a 4.6% median rate for end-2027, up from 4.1% in September. Stocks fell about 0.8% on the day, and some forecasters now expect the next hike as soon as January. This is the backdrop for December's tech sell-off.",
+      "action": "",
+      "cves": [],
+      "tickers": [],
+      "tags": [
+        "fed",
+        "interest-rates",
+        "macro"
+      ],
+      "sources": [
+        {
+          "title": "CNBC: Fed interest rate decision December 2026, live updates",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        }
+      ]
+    },
+    {
+      "id": "xbox-survey-confidence-job-cuts-2026-12",
+      "section": "markets",
+      "category": "tech-stocks",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "Microsoft gaming: leaked Xbox survey shows falling staff confidence amid ~3,200 planned job cuts",
+      "summary": "A leaked internal survey puts confidence in Xbox leadership at 53/100 and belonging at 47/100, during a restructuring expected to cut about 3,200 jobs in Microsoft's gaming division. Microsoft has not commented.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "MSFT"
+      ],
+      "tags": [
+        "microsoft",
+        "xbox",
+        "layoffs"
+      ],
+      "sources": [
+        {
+          "title": "Kotaku: Leaked internal survey suggests Xbox staff are losing confidence with leadership",
+          "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168"
+        },
+        {
+          "title": "People Matters: Xbox employee confidence falls as Microsoft plans 3,200 job cuts",
+          "url": "https://peoplematters.in/news/strategic-hr/xbox-under-asha-sharma-employee-confidence-falls-as-microsoft-plans-3200-job-cuts-53914"
+        }
+      ]
+    },
+    {
+      "id": "eve-online-breach-2026-12",
+      "section": "gaming",
+      "category": "security",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "EVE Online / EVE Vanguard breach exposes which characters belong to which players",
+      "summary": "Fenris Creations disclosed on Dec 11 that an attacker used a stolen internal login-service credential (Dec 5) to pull account data: emails, usernames and character names, plus full name and birth date for some older accounts. No passwords or payment data. The worry is that alts and in-game spy networks can now be unmasked.",
+      "action": "If you play: turn on 2FA and expect targeted phishing to your account email.",
+      "cves": [],
+      "tags": [
+        "eve-online",
+        "breach",
+        "mmo"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer: EVE Online data breach exposes players' real-world identities",
+          "url": "https://bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities"
+        },
+        {
+          "title": "PC Gamer: EVE Online suffers data breach with player identities compromised",
+          "url": "https://pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours"
+        }
+      ]
+    },
+    {
+      "id": "steam-winter-sale-2026",
+      "section": "gaming",
+      "category": "deals",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Steam Winter Sale runs Dec 17 - Jan 4; Steam Awards voting opens",
+      "summary": "The 18-day sale starts today at 10:00 PT (20:00 Finnish time) and ends Jan 4, 2027. Voting for the 10th Steam Awards opens the same day, with a new Hall of Fame award.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "steam",
+        "valve",
+        "sale"
+      ],
+      "sources": [
+        {
+          "title": "The Loadout: Steam Winter Sale starts December 17 with a new Hall of Fame award",
+          "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+        }
+      ]
+    },
+    {
+      "id": "gaming-roundup-2026-12-week51",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "Week roundup: Pragmata passes 3M sold, Metroid Direct on Jan 7, Nintendo cracks down on eShop clones",
+      "summary": "Capcom says Pragmata has sold over 3 million copies since April. Nintendo has a Metroid Direct set for Jan 7, 2027, and reportedly tightened developer guidelines against low-effort and copycat eShop games. PS Plus Extra/Premium December games (Astro Bot, Dynasty Warriors: Origins, Mass Effect Legendary Edition) are out now.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "capcom",
+        "nintendo",
+        "playstation"
+      ],
+      "sources": [
+        {
+          "title": "RecapFeed: Gaming news, 15 December 2026",
+          "url": "https://recapfeed.com/today/2026-12-15/"
+        },
+        {
+          "title": "PlayStation LifeStyle: PS Plus Extra, Premium December 2026 games rolling out",
+          "url": "https://playstationlifestyle.net/2026/12/14/ps-plus-extra-premium-december-2026-games-out-now"
+        }
+      ]
+    },
+    {
+      "id": "game-releases-2026-week51",
+      "section": "gaming",
+      "category": "release",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "Out this week: Commandos: Origins, Yooka-Laylee Impossible Lair on Switch 2, Ravenswatch",
+      "summary": "Releases for Dec 14-20 include Silver Palace: House of Greed (Dec 14), Commandos: Origins (Dec 15), Yooka-Laylee and the Impossible Lair on Switch 2 (Dec 16), and Dice Gambit and Ravenswatch (Dec 17-18).",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "releases",
+        "switch-2"
+      ],
+      "sources": [
+        {
+          "title": "DLCompare: This week's video game releases (week 51)",
+          "url": "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-51"
+        }
+      ]
+    },
+    {
+      "id": "boe-ecb-decisions-preview-2026-12-17",
+      "section": "markets",
+      "category": "macro",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "Bank of England and ECB decide today; markets price hikes to 4.25% and 2.75%",
+      "summary": "Both central banks announce on Dec 17. Markets price roughly a 75-80% chance the BoE lifts Bank Rate to 4.25% from 4.00%, with economists split on the vote (UK unemployment 4.7%, CPI 3.6%). For the ECB, all 73 economists in a Reuters poll expect a deposit-rate hike to 2.75%, its third this year, though slowing euro-area activity suggests it may be the last of the cycle. Micron and Nike also report after the US close.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "MU",
+        "NKE"
+      ],
+      "tags": [
+        "boe",
+        "ecb",
+        "interest-rates"
+      ],
+      "sources": [
+        {
+          "title": "CNBC: Bank of England and ECB expected to raise rates Thursday",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        },
+        {
+          "title": "investingLive: Bank of England preview: a rise to 4.25% is favoured",
+          "url": "https://investinglive.com/central-banks/bank-of-england-preview-a-rise-to-4-25-is-favoured-but-it-could-come-down-to-one-vote/"
+        },
+        {
+          "title": "MLQ: What to watch Thursday, Dec. 17: BoE and ECB decisions, Micron, Nike",
+          "url": "https://mlq.ai/news/what-to-watch-thursday-dec-17-boe-and-ecb-decisions-micron-nike/"
+        }
+      ]
+    }
+  ]
+}
