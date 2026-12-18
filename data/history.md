@@ -2,6 +2,20 @@
 
 date | section | id | category | CVEs | title
 ---|---|---|---|---|---
+2026-12-18 | it | nemesiis-worm-ransomware-doj-2026-12 | vulnerability | CVE-2026-142748 | UPDATE: NemesIIS (CVE-2026-142748) now wormable and used for ransomware; 3,000+ IIS servers hit, US DOJ alert system reportedly breached
+2026-12-18 | it | vmware-vcenter-sso-cve-2026-123903 | vulnerability | CVE-2026-123903 | VMware vCenter Server SSO auth bypass exploited, in CISA KEV with Dec 18 deadline (CVE-2026-123903, CVSS 9.8)
+2026-12-18 | it | drupal-jsonapi-cve-2026-154269 | vulnerability | CVE-2026-154269 | Drupal core JSON:API flaw exploited to read restricted data (CVE-2026-154269, SA-CORE-2026-020)
+2026-12-18 | it | redis-breach-github-keys-2026-12 | breach | - | Redis breached via stolen GitHub credentials: development and release systems hit, 26 customer database backups exposed
+2026-12-18 | it | deutz-serdia-supply-chain-2026-12 | breach | - | German engine maker DEUTZ: hijacked SerDia diagnostic updater pushed credential stealer to 1,000+ devices, Microsoft says
+2026-12-18 | it | m365-signin-outage-europe-2026-12-17 | cloud | - | Microsoft 365 sign-in outage hits UK, Germany, Netherlands, France and Poland (MO1596765), the latest in a week of Azure/M365 incidents
+2026-12-18 | it | ai-roundup-2026-12-17 | ai | - | AI roundup: Google's partner-only cyber-defense model Gemini Titanium, Anthropic's Claude Conjectures, four US states sue AI labs
+2026-12-18 | markets | us-stocks-chip-meltup-2026-12-17 | markets | - | Wall Street's best day in weeks: S&P 500 +3.19%, Nasdaq +4.14%, Dow +1,057 as Nvidia jumps 11.75%
+2026-12-18 | markets | ecb-hike-boe-hold-2026-12-17 | macro | - | ECB hikes deposit rate to 2.75%; Bank of England surprises with a 5-4 hold at 4%; European stocks snap 5-day slide
+2026-12-18 | markets | micron-fq1-2027-earnings | earnings | - | Micron posts record $63.6B quarter and guides ~$68B, adds $36B buyback, but shares slip after hours
+2026-12-18 | markets | wsb-mentions-2026-12-18 | tech-stocks | - | WSB pulse: Micron takes #1 with 1,000+ mentions on earnings night; Moderna rockets from #282 to #6
+2026-12-18 | gaming | ea-savvy-entertainment-merger-2026-12 | industry | - | Saudi PIF to merge EA with Savvy Games Group into 'Savvy Entertainment', Andrew Wilson as CEO
+2026-12-18 | gaming | kotor-remake-tga-leak-payment-2026-12 | industry | - | Bloomberg: Game Awards asked Saber to pay to keep leaked Star Wars KOTOR remake trailer in the show
+2026-12-18 | gaming | gaming-roundup-2026-12-18 | industry | - | Roundup: GTA VI and Zelda drive record US November spending; Tencent puts ~EUR 450M into Ubisoft; Witcher 4 cast news
 2026-12-17 | it | cisa-kev-22-additions-2026-12-16 | vulnerability | CVE-2026-120017 CVE-2026-142383 CVE-2026-41225 CVE-2026-58073 CVE-2026-58072 | CISA adds 22 exploited flaws to KEV in one day; 18 due by Dec 19 (SAP NetWeaver, FortiWeb, F5 BIG-IP, Veeam VSPC and more)
 2026-12-17 | it | cisco-asa-ftd-cve-2026-131524 | vulnerability | CVE-2026-131524 | Cisco ASA / FTD max-severity VPN flaw exploited to run code as root (CVE-2026-131524)
 2026-12-17 | it | windows-httpsys-iis2bleed-cve-2026-145705 | vulnerability | CVE-2026-145705 | Windows HTTP.sys 'IIS2Bleed' memory leak now exploited, added to KEV (CVE-2026-145705)

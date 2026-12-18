@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-18",
+  "headline": "NemesIIS goes wormable and hits US agencies (breaches in Finland too); vCenter auth bypass in KEV; Drupal JSON:API exploited; Redis breached via GitHub keys",
+  "headlines": {
+    "markets": "Chip-led melt-up: S&P 500 +3.2%, Nasdaq +4.1% as Nvidia jumps ~12%; ECB hikes to 2.75% while the Bank of England surprises with a hold",
+    "gaming": "EA and Savvy Games to merge into 'Savvy Entertainment'; KOTOR remake trailer drama at The Game Awards; GTA VI drives a record US November"
+  },
+  "items": [
+    {
+      "id": "nemesiis-worm-ransomware-doj-2026-12",
+      "followUpOf": "dotnet-framework-cve-2026-142748",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "UPDATE: NemesIIS (CVE-2026-142748) now wormable and used for ransomware; 3,000+ IIS servers hit, US DOJ alert system reportedly breached",
+      "summary": "Exploitation of the ASP.NET / IIS 'NemesIIS' flaw patched on Dec 8 has escalated: Huntress now counts about 3,247 compromised servers at 2,945 organisations, ESET has found a self-spreading worm ('NemesIIS Autohunt') scanning internet-facing IIS, and attackers are stealing ASP.NET machine keys so webshells survive patching. ThreatLocker saw an attempt to encrypt a server about 22 hours after first exploitation, and reports (Forbes via Gambit Security, disputed by SOCRadar) say the US Justice Department's staff emergency alert system was breached. Finland's NCSC-FI says the flaw has also led to data breaches in Finland.",
+      "action": "Patching alone is not enough: on every internet-facing IIS server that was unpatched after Dec 8, hunt for webshells and unknown DLLs, rotate ASP.NET machine keys and app secrets, and rebuild hosts that show signs of compromise.",
+      "cves": ["CVE-2026-142748"],
+      "tags": ["microsoft", "iis", "asp.net", "ransomware", "ncsc-fi", "worm"],
+      "sources": [
+        { "title": "The Hacker News: Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts", "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html" },
+        { "title": "BleepingComputer: Hackers automate NemesIIS exploitation with self-spreading malware", "url": "https://bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware" },
+        { "title": "BleepingComputer: NemesIIS exploitation: From reconnaissance to ransomware", "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/" },
+        { "title": "Security Affairs: AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw", "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html" },
+        { "title": "SOCRadar: Patched NemesIIS servers can still hide webshells and stolen keys", "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/" },
+        { "title": "Verkkouutiset: Vakava varoitus Microsoftin haavoittuvuudesta - Suomessa jo tietomurtoja", "url": "https://verkkouutiset.fi/a/vakava-varoitus-microsoftin-haavoittuvuudesta-suomessa-jo-tietomurtoja" }
+      ]
+    },
+    {
+      "id": "vmware-vcenter-sso-cve-2026-123903",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "VMware vCenter Server SSO auth bypass exploited, in CISA KEV with Dec 18 deadline (CVE-2026-123903, CVSS 9.8)",
+      "summary": "CISA added CVE-2026-123903, an authentication bypass in the vmdir service behind vCenter Single Sign-On, to KEV on Dec 15 and gave federal agencies until Dec 18. It lets an unauthenticated attacker gain admin control of the SSO directory; a public proof-of-concept has existed since Broadcom's November advisory and there is no workaround. In the same week CISA flagged the older VMware Tools flaw CVE-2023-20867 as used in ransomware campaigns.",
+      "action": "Upgrade vCenter now (9.0.x to 9.0.2.0300, 9.1.x to 9.1.2, or the fixed build for your branch per Broadcom's advisory). Make sure vCenter is not reachable from the internet and review SSO admin accounts for anything new.",
+      "cves": ["CVE-2026-123903"],
+      "tags": ["vmware", "broadcom", "vcenter", "cisa-kev"],
+      "sources": [
+        { "title": "BleepingComputer: CISA warns of critical VMware vCenter Server flaw exploited in attacks", "url": "https://bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks" },
+        { "title": "NHS England Digital: Active Exploitation of Vulnerability in VMware vCenter Server (CVE-2026-123903)", "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4921" },
+        { "title": "Field Effect: VMware patches 23 flaws including another critical vCenter authentication bypass", "url": "https://fieldeffect.com/blog/vmware-patches-23-flaws-including-another-critical-vcenter-authentication-bypass" },
+        { "title": "BleepingComputer: CISA: Ransomware gangs now exploiting VMware auth bypass flaw", "url": "https://bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks" }
+      ]
+    },
+    {
+      "id": "drupal-jsonapi-cve-2026-154269",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Drupal core JSON:API flaw exploited to read restricted data (CVE-2026-154269, SA-CORE-2026-020)",
+      "summary": "Drupal's Dec 16 advisory SA-CORE-2026-020 fixes a JSON:API module flaw that lets anonymous visitors read restricted content, and Drupal says it is already exploited in the wild. Fixed versions are 12.0.1, 11.5.1, 11.4.15 and 10.6.24; sites without JSON:API enabled are not affected. Trackers report CISA added it to KEV on Dec 17 together with a Ping Identity PingAM and a Barracuda Email Security Gateway flaw.",
+      "action": "Update Drupal sites to the fixed release, or uninstall the JSON:API module if you don't use it. Drupal Steward only blocks some attack paths, so don't rely on it alone.",
+      "cves": ["CVE-2026-154269"],
+      "tags": ["drupal", "cms", "cisa-kev"],
+      "sources": [
+        { "title": "Drupal: SA-CORE-2026-020", "url": "https://drupal.org/sa-core-2026-020" },
+        { "title": "OX Security: CVE-2026-154269: Unauthenticated Drupal JSON:API Flaw Exploited in the Wild", "url": "https://www.ox.security/blog/cve-2026-154269-unauthenticated-drupal-jsonapi-flaw-exploited-in-the-wild/" },
+        { "title": "Mallory: CISA Adds Exploited PingAM, Barracuda ESG, and Drupal Flaws to KEV", "url": "https://mallory.ai/stories/01a2856a-2a59-7f6e-af31-09f41fbdfd79" }
+      ]
+    },
+    {
+      "id": "redis-breach-github-keys-2026-12",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Redis breached via stolen GitHub credentials: development and release systems hit, 26 customer database backups exposed",
+      "summary": "Redis disclosed that attackers used stolen GitHub keys and malware to get into its development systems and software release pipeline (Aikido traced it to a test workflow pushed to a RediSearch repository). Redis says a limited number of customer database backups on an entry-level tier were exposed, 26 databases in total, and that no other tier is affected. It is moving release signing to AWS KMS so private signing keys are no longer in GitHub Actions.",
+      "action": "If you use Redis Cloud entry-level tier, check for a notification from Redis. Verify signatures/checksums of Redis builds and modules pulled in the last few weeks against Redis's official security channel guidance.",
+      "cves": [],
+      "tags": ["redis", "supply-chain", "github"],
+      "sources": [
+        { "title": "Redis: Security Incident: Update on Redis development systems and software releases", "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/" },
+        { "title": "The Stack: Redis breach leaks customer data through stolen GitHub credentials", "url": "https://www.thestack.technology/redis-breach-leaks-customer-data-through-stolen-github-credentials/" },
+        { "title": "Aikido: Redis GitHub accounts compromised", "url": "https://aikido.dev/blog/redis-github-accounts-compromised" }
+      ]
+    },
+    {
+      "id": "deutz-serdia-supply-chain-2026-12",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "German engine maker DEUTZ: hijacked SerDia diagnostic updater pushed credential stealer to 1,000+ devices, Microsoft says",
+      "summary": "Microsoft reported that attackers breached a third-party host behind the update channel of DEUTZ's SerDia diagnostic software and, from Dec 2, delivered an infostealer through the legitimate DeutzUpdateTool.exe to more than 1,000 devices at hundreds of organisations. The malware collected browser, Windows, SSH, cloud, Git, VPN and remote-access credentials. Microsoft suspects an AI-agent-driven attack framework; DEUTZ's own domain was not compromised and it says the malicious source was shut down Dec 3.",
+      "action": "If any workshop or OT laptops run DEUTZ SerDia, disable the updater, isolate and rebuild affected machines, check for traffic to deutz-diagnose.de, and rotate every credential used on those devices.",
+      "cves": [],
+      "tags": ["deutz", "supply-chain", "ot", "infostealer", "germany"],
+      "sources": [
+        { "title": "BleepingComputer: AI-powered attack hijacked DEUTZ SerDia updates to push infostealer", "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer" },
+        { "title": "CSO Online: AI-assisted attack poisons German engine software to hit hundreds of orgs", "url": "https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html" },
+        { "title": "Muropaketti: Hakkerit iskivät moottorivalmistajan ohjelmistopäivityksiin", "url": "https://muropaketti.com/tietotekniikka/tietotekniikkauutiset/hakkerit-iskivat-moottorivalmistajan-ohjelmistopaivityksiin-ehti-levita-yli-1000-laitteeseen" }
+      ]
+    },
+    {
+      "id": "m365-signin-outage-europe-2026-12-17",
+      "category": "cloud",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Microsoft 365 sign-in outage hits UK, Germany, Netherlands, France and Poland (MO1596765), the latest in a week of Azure/M365 incidents",
+      "summary": "On Dec 17 users in five European countries got repeated login prompts and HTTP 503 errors in Teams, OneDrive and other M365 apps; Microsoft classed it as a service degradation (MO1596765) and declared it restored at 13:31 UTC after about 4.5 hours, without giving a root cause yet. It follows an 11-hour multi-region Azure Storage outage on Dec 13 (triggered by an internal security scan hitting a latent Host Agent bug) and an Azure DNS problem in West Europe on Dec 14. Microsoft says there's no sign of malicious activity.",
+      "action": "Watch the post-incident report for MO1596765 in the M365 admin center and keep a fallback communication channel ready for users if sign-ins break again.",
+      "cves": [],
+      "tags": ["microsoft-365", "azure", "entra-id", "outage"],
+      "sources": [
+        { "title": "Cybersecurity News: Microsoft 365 Outage Disrupts Teams and OneDrive Sign-Ins For Users Across Multiple Countries", "url": "https://cybersecuritynews.com/microsoft-365-outage-disrupts-teams/" },
+        { "title": "FourWeekMBA: Every Microsoft Outage in December 2026: A Running List", "url": "https://fourweekmba.com/microsoft-outages-december-2026/" },
+        { "title": "Business Standard: Microsoft 365 outage resolved; company says India users were unaffected", "url": "https://www.business-standard.com/technology/tech-news/microsoft-365-outage-hits-india-again-users-report-login-failures-126121700765_1.html" }
+      ]
+    },
+    {
+      "id": "ai-roundup-2026-12-17",
+      "category": "ai",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "AI roundup: Google's partner-only cyber-defense model Gemini Titanium, Anthropic's Claude Conjectures, four US states sue AI labs",
+      "summary": "Google unveiled Gemini Titanium, a frontier cyber-defense model limited to vetted partners through a new 'Fairwind Beacon' tier. Anthropic launched Claude Conjectures, an open catalog of possible biology discoveries found by Claude agents, with up to $100M in grants for scientists to test them. Attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed a complaint on Dec 16 naming OpenAI, Anthropic, Google and Meta among others.",
+      "action": "",
+      "cves": [],
+      "tags": ["google", "anthropic", "openai", "ai-regulation"],
+      "sources": [
+        { "title": "AI Weekly: AI News Today, December 17: Top Stories", "url": "https://aiweekly.co/ai-news-today" },
+        { "title": "Tech Startups: AI News Today: OpenAI Claims Math Breakthrough, Anthropic Says the Singularity Has Begun, Google Launches Lyria 4", "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/" }
+      ]
+    },
+    {
+      "id": "us-stocks-chip-meltup-2026-12-17",
+      "section": "markets",
+      "category": "markets",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Wall Street's best day in weeks: S&P 500 +3.19%, Nasdaq +4.14%, Dow +1,057 as Nvidia jumps 11.75%",
+      "summary": "On Dec 17 the S&P 500 closed at 7,196.60 (+3.19%, its second-best day of 2026), the Nasdaq Composite at 24,420.18 (+4.14%) and the Dow at 48,973.79 (+1,057 points, +2.2%), with every S&P sector up. Nvidia (+11.75%) and AMD (+11.6%) led after Bloomberg reported Anthropic is in talks with Goldman Sachs, Apollo and Blackstone to raise about $17B in debt to buy Nvidia chips, and Commerce Secretary Lutnick told the Senate 127,000 Nvidia H200 chips had been licensed for export. The rally comes after the Nasdaq slid into correction territory; the S&P is still about 8% below its October record.",
+      "action": "",
+      "cves": [],
+      "tickers": ["NVDA", "AMD"],
+      "tags": ["us-markets", "semiconductors", "ai"],
+      "sources": [
+        { "title": "Yahoo Finance: How major US stock indexes fared Thursday 12/17/2026", "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html" },
+        { "title": "Motley Fool: Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/" },
+        { "title": "TipRanks: Why Nvidia Stock Is Surging Today", "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026" }
+      ]
+    },
+    {
+      "id": "ecb-hike-boe-hold-2026-12-17",
+      "followUpOf": "boe-ecb-decisions-preview-2026-12-17",
+      "section": "markets",
+      "category": "macro",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "ECB hikes deposit rate to 2.75%; Bank of England surprises with a 5-4 hold at 4%; European stocks snap 5-day slide",
+      "summary": "The ECB raised all three key rates by 25 bp (deposit 2.75%, refi 2.90%, from Dec 23), its third hike of 2026, citing a persistent energy shock with euro-area inflation at 3.7% in November; it did not pre-commit to more, and several economists think this may be the last hike of the cycle. Lagarde hands over to Pablo Hernández de Cos in February. The Bank of England unexpectedly held at 4% on a 5-4 vote (four wanted 4.25%). The STOXX 600 rose 1.18% to 636.48 and the DAX 1.41% to 25,172.39 as chipmakers led.",
+      "action": "",
+      "cves": [],
+      "tags": ["ecb", "bank-of-england", "rates", "europe"],
+      "sources": [
+        { "title": "ECB: Monetary policy decisions (17 December 2026)", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html" },
+        { "title": "Euronews: ECB raises interest rates for third time in 2026 as energy shock keeps inflation high", "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high" },
+        { "title": "investingLive: European stocks rally as the ECB hikes and the Bank of England holds", "url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/" }
+      ]
+    },
+    {
+      "id": "micron-fq1-2027-earnings",
+      "section": "markets",
+      "category": "earnings",
+      "severity": "high",
+      "confidence": "reported",
+      "title": "Micron posts record $63.6B quarter and guides ~$68B, adds $36B buyback, but shares slip after hours",
+      "summary": "Micron reported fiscal Q1 2027 revenue of about $63.61B after the Dec 17 close, above its own $61.5B (+/- $1.5B) guidance, and guided next quarter to about $68.0B with gross margin near 87%. The board added $36B to the buyback. The stock had gained 7.6% in the regular session and is up roughly 158% into the report, then fell in after-hours trading (reports range from about -4% to -7%).",
+      "action": "",
+      "cves": [],
+      "tickers": ["MU"],
+      "tags": ["micron", "memory", "hbm", "earnings"],
+      "sources": [
+        { "title": "VLSI: Micron Posts Record $63.6B Quarter as Shares Fall After Hours", "url": "https://www.vlsi.kr/en/micron-fq1-record-earnings-beat-but-down-en/" },
+        { "title": "Tape and Odds: Micron Earnings December 17", "url": "https://www.tapeandodds.com/micron-earnings-december-2026/" },
+        { "title": "FourWeekMBA: Micron Is Up 158% Into Its Dec 17 Results; It Guided $61.5B", "url": "https://fourweekmba.com/ai-micron-is-up-158-into-its-dec-17-results-it-guided-61-5b/" }
+      ]
+    },
+    {
+      "id": "wsb-mentions-2026-12-18",
+      "section": "markets",
+      "category": "tech-stocks",
+      "severity": "meme",
+      "confidence": "reported",
+      "title": "WSB pulse: Micron takes #1 with 1,000+ mentions on earnings night; Moderna rockets from #282 to #6",
+      "summary": "Micron is now the most-talked-about ticker on r/wallstreetbets with 1,009 mentions in 24h (+259%, up from #3) as the sub digests the record quarter and the after-hours dip. NVDA slips to #2 (694 mentions, -7%) despite its ~12% jump, SPY is #3 and AMD mentions rose 51%. The wild card: Moderna went from #282 to #6 (75 mentions, +7,400%), Nike from #207 to #11, and Sandisk more than doubled to #7. Semis remain the main character.",
+      "action": "",
+      "cves": [],
+      "tickers": ["MU", "NVDA", "AMD", "MRNA", "NKE", "SNDK"],
+      "tags": ["wsb", "retail-sentiment"],
+      "sources": [
+        { "title": "ApeWisdom: live r/wallstreetbets ticker mentions (last 24h)", "url": "https://apewisdom.io/subreddit/wallstreetbets/" }
+      ]
+    },
+    {
+      "id": "ea-savvy-entertainment-merger-2026-12",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Saudi PIF to merge EA with Savvy Games Group into 'Savvy Entertainment', Andrew Wilson as CEO",
+      "summary": "Saudi Arabia's Public Investment Fund, which completed its $55B buyout of Electronic Arts in August, announced it will combine EA with Savvy Games Group (owner of Scopely and Niantic's games) into a new company, Savvy Entertainment. EA CEO Andrew Wilson will run the combined group and CFO Stuart Canfield takes the same role; EA keeps operating as its own brand. The deal still needs regulatory approval.",
+      "action": "",
+      "cves": [],
+      "tags": ["ea", "savvy-games", "pif", "m&a"],
+      "sources": [
+        { "title": "Game Developer: Saudi Arabia's Public Investment Fund officially merges Savvy Games Group with Electronic Arts", "url": "https://gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts" },
+        { "title": "PC Gamer: EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment", "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/" },
+        { "title": "GamesBeat: The Saudi's Public Investment Fund combines EA and Savvy Games Group", "url": "https://gamesbeat.com/the-saudis-public-investment-fund-combines-ea-and-savvy-games-group-with-andrew-wilson-named-ceo/" }
+      ]
+    },
+    {
+      "id": "kotor-remake-tga-leak-payment-2026-12",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "low",
+      "confidence": "reported",
+      "title": "Bloomberg: Game Awards asked Saber to pay to keep leaked Star Wars KOTOR remake trailer in the show",
+      "summary": "After the Knights of the Old Republic remake trailer leaked a day early through an Xbox/Microsoft Store listing, Geoff Keighley reportedly asked Saber Interactive to pay to keep it in The Game Awards on Dec 10, according to Bloomberg. The trailer still aired, moved to second-to-last, with Capcom's new Ace Attorney game closing the show. Whether Saber paid is unclear.",
+      "action": "",
+      "cves": [],
+      "tags": ["the-game-awards", "saber", "star-wars", "kotor"],
+      "sources": [
+        { "title": "Game Developer: Report: After leak, a Star Wars remake trailer nearly got bumped from The Game Awards", "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards" },
+        { "title": "Inven Global: Keighley asked Saber to pay to keep leaked KOTOR remake trailer in The Game Awards, Bloomberg reports", "url": "https://www.invenglobal.com/articles/30088/keighley-asked-saber-to-pay-to-keep-leaked-kotor-remake-trailer-in-the-game-awards-bloomberg-reports" }
+      ]
+    },
+    {
+      "id": "gaming-roundup-2026-12-18",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "Roundup: GTA VI and Zelda drive record US November spending; Tencent puts ~EUR 450M into Ubisoft; Witcher 4 cast news",
+      "summary": "Circana says US players spent a November-record $7.13B, powered by Grand Theft Auto VI and the Ocarina of Time remake (Bloomberg). In Europe, Ubisoft announced an investment of about EUR 450M from Tencent on Dec 9 and named Roger Collum to lead Creative House 4 (Rayman, Prince of Persia, Beyond Good & Evil). CD Projekt won two Game Awards and announced Lady Gaga, Matthew Lewis and Travis Fimmel for The Witcher 4. Xbox also had 11 releases and the year's last Game Pass additions on Dec 17.",
+      "action": "",
+      "cves": [],
+      "tags": ["circana", "gta-vi", "ubisoft", "tencent", "cd-projekt", "xbox"],
+      "sources": [
+        { "title": "Bloomberg: Grand Theft Auto VI, Zelda Drive Record November Sales for US Gaming Industry", "url": "https://bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending" },
+        { "title": "Ubisoft Press Center", "url": "https://www.ubisoft.com/en-us/company/press" },
+        { "title": "CD PROJEKT: News Archive", "url": "https://www.cdprojekt.com/en/media/news/" },
+        { "title": "Pure Xbox: 11 Xbox Games Are Releasing Today, Plus The Final Additions To Xbox Game Pass in 2026", "url": "https://www.purexbox.com/news/2026/12/11-xbox-games-are-releasing-today-plus-the-final-additions-to-xbox-game-pass-in-2026-december-17" }
+      ]
+    }
+  ]
+}

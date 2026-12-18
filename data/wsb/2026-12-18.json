@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-18",
+ "fetched": "2026-12-18T07:45:04.401Z",
+ "source": "https://apewisdom.io/subreddit/wallstreetbets/",
+ "top": [
+  {
+   "rank": 1,
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "mentions": 1009,
+   "upvotes": 2857,
+   "rank24hAgo": 3,
+   "mentions24hAgo": 281
+  },
+  {
+   "rank": 2,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "mentions": 694,
+   "upvotes": 2069,
+   "rank24hAgo": 1,
+   "mentions24hAgo": 748
+  },
+  {
+   "rank": 3,
+   "ticker": "SPY",
+   "name": "SPDR S&P 500 ETF Trust",
+   "mentions": 407,
+   "upvotes": 886,
+   "rank24hAgo": 2,
+   "mentions24hAgo": 339
+  },
+  {
+   "rank": 4,
+   "ticker": "QQQ",
+   "name": "Invesco QQQ ETF",
+   "mentions": 152,
+   "upvotes": 271,
+   "rank24hAgo": 4,
+   "mentions24hAgo": 135
+  },
+  {
+   "rank": 5,
+   "ticker": "AMD",
+   "name": "AMD",
+   "mentions": 118,
+   "upvotes": 592,
+   "rank24hAgo": 5,
+   "mentions24hAgo": 78
+  },
+  {
+   "rank": 6,
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "mentions": 75,
+   "upvotes": 194,
+   "rank24hAgo": 282,
+   "mentions24hAgo": 1
+  },
+  {
+   "rank": 7,
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "mentions": 56,
+   "upvotes": 126,
+   "rank24hAgo": 16,
+   "mentions24hAgo": 26
+  },
+  {
+   "rank": 8,
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "mentions": 53,
+   "upvotes": 269,
+   "rank24hAgo": 9,
+   "mentions24hAgo": 42
+  },
+  {
+   "rank": 9,
+   "ticker": "ET",
+   "name": "Energy Transfer Partners",
+   "mentions": 45,
+   "upvotes": 62,
+   "rank24hAgo": 10,
+   "mentions24hAgo": 39
+  },
+  {
+   "rank": 10,
+   "ticker": "SOXL",
+   "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+   "mentions": 45,
+   "upvotes": 83,
+   "rank24hAgo": 11,
+   "mentions24hAgo": 34
+  },
+  {
+   "rank": 11,
+   "ticker": "NKE",
+   "name": "Nike",
+   "mentions": 31,
+   "upvotes": 46,
+   "rank24hAgo": 207,
+   "mentions24hAgo": 1
+  },
+  {
+   "rank": 12,
+   "ticker": "GOOG",
+   "name": "Alphabet (Google)",
+   "mentions": 29,
+   "upvotes": 49,
+   "rank24hAgo": 7,
+   "mentions24hAgo": 59
+  },
+  {
+   "rank": 13,
+   "ticker": "NBIS",
+   "name": "Nebius Group",
+   "mentions": 28,
+   "upvotes": 26,
+   "rank24hAgo": 21,
+   "mentions24hAgo": 17
+  },
+  {
+   "rank": 14,
+   "ticker": "AM",
+   "name": "Antero Midstream",
+   "mentions": 26,
+   "upvotes": 44,
+   "rank24hAgo": 12,
+   "mentions24hAgo": 32
+  },
+  {
+   "rank": 15,
+   "ticker": "IT",
+   "name": "Gartner",
+   "mentions": 25,
+   "upvotes": 68,
+   "rank24hAgo": 19,
+   "mentions24hAgo": 18
+  },
+  {
+   "rank": 16,
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "mentions": 23,
+   "upvotes": 48,
+   "rank24hAgo": 8,
+   "mentions24hAgo": 46
+  },
+  {
+   "rank": 17,
+   "ticker": "MSTR",
+   "name": "MicroStrategy",
+   "mentions": 21,
+   "upvotes": 31,
+   "rank24hAgo": 6,
+   "mentions24hAgo": 68
+  },
+  {
+   "rank": 18,
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "mentions": 15,
+   "upvotes": 31,
+   "rank24hAgo": 14,
+   "mentions24hAgo": 20
+  },
+  {
+   "rank": 19,
+   "ticker": "SO",
+   "name": "Southern Company",
+   "mentions": 15,
+   "upvotes": 27,
+   "rank24hAgo": 29,
+   "mentions24hAgo": 12
+  },
+  {
+   "rank": 20,
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "mentions": 14,
+   "upvotes": 29,
+   "rank24hAgo": 147,
+   "mentions24hAgo": 1
+  },
+  {
+   "rank": 21,
+   "ticker": "YOU",
+   "name": "CLEAR Secure",
+   "mentions": 14,
+   "upvotes": 27,
+   "rank24hAgo": 24,
+   "mentions24hAgo": 13
+  },
+  {
+   "rank": 22,
+   "ticker": "WOLF",
+   "name": "Wolfspeed",
+   "mentions": 14,
+   "upvotes": 107,
+   "rank24hAgo": 582,
+   "mentions24hAgo": 1
+  },
+  {
+   "rank": 23,
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "mentions": 13,
+   "upvotes": 30,
+   "rank24hAgo": 13,
+   "mentions24hAgo": 29
+  },
+  {
+   "rank": 24,
+   "ticker": "AAPL",
+   "name": "Apple",
+   "mentions": 12,
+   "upvotes": 26,
+   "rank24hAgo": 34,
+   "mentions24hAgo": 9
+  },
+  {
+   "rank": 25,
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "mentions": 12,
+   "upvotes": 10,
+   "rank24hAgo": 51,
+   "mentions24hAgo": 7
+  }
+ ]
+}
