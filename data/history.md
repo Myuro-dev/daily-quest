@@ -2,6 +2,26 @@
 
 date | section | id | category | CVEs | title
 ---|---|---|---|---|---
+2026-12-21 | it | barracuda-esg-pingam-kev-2026-12-17 | vulnerability | CVE-2026-151754 CVE-2026-133146 | Barracuda Email Security Gateway command injection (CVE-2026-151754) and PingAM identity flaw (CVE-2026-133146) exploited, added to CISA KEV
+2026-12-21 | it | keycloak-auth-bypass-cve-2026-127227 | vulnerability | CVE-2026-127227 | Critical Keycloak identity-brokering auth bypass (CVE-2026-127227, CVSS 9.6) reportedly exploited to hijack admin accounts
+2026-12-21 | it | supo-russia-signal-hijacking-finland-2026-12 | industry | - | Supo: Russian intelligence is trying to hijack Signal accounts of Finnish officials, defence executives and influencers
+2026-12-21 | it | 1password-breach-fake-job-interview-2026-12 | breach | - | 1Password: November breach began with a fake LinkedIn job interview; stolen GitHub token led to customer records
+2026-12-21 | it | windows11-kb5135566-install-failures-2026-12 | patch | - | Windows 11 December update KB5135566 fails at 99% (0x800f081f) on some PCs; Microsoft says a reinstall may be needed
+2026-12-21 | it | yotpo-breach-ikea-update-2026-12 | breach | - | UPDATE: Ikea customer data also leaked in the Yotpo supplier breach that hit Finnish retailers
+2026-12-21 | it | github-issues-fake-fix-malware-2026-12 | vulnerability | - | Malware campaign posts fake 'fixes' on GitHub bug reports in Codex, Claude Code and other projects
+2026-12-21 | it | woolworths-cyberattack-offline-2027 | breach | - | Woolworths cyberattacks: online shopping down until 2027, ~A$180M lost sales; Australia hit by a wave of retail and bank incidents
+2026-12-21 | it | chrome-159-stable-2026-12-17 | patch | CVE-2026-155242 | Chrome 159 update fixes 16 flaws incl. critical FileAPI memory bug (CVE-2026-155242); none exploited
+2026-12-21 | it | entra-pim-vms-agents-december-2026 | tool | - | Microsoft Entra December update: just-in-time PIM for Azure VMs, Arc Linux servers and AI agents; Identity Risk Reduction Agent preview
+2026-12-21 | it | sector16-hacker-sentenced-2026-12 | industry | - | Hacker gets 100 months for Russian-backed Sector16 attacks on US oil and gas SCADA systems
+2026-12-21 | markets | us-stocks-triple-witching-2026-12-18 | markets | - | Wall Street extends rally on triple-witching Friday: S&P 500 +1.46%, Nasdaq +1.92%, Dow +1.23%; Micron slides 8%
+2026-12-21 | markets | anthropic-nasdaq100-inclusion-2026-12-21 | tech-stocks | - | Anthropic joins the Nasdaq-100 today after shares jump ~13% to a record on Friday
+2026-12-21 | markets | europe-stocks-rebound-novo-2026-12-18 | markets | - | European stocks end five-day slide: STOXX 600 +1.2%, Helsinki OMXH25 +1.0%; Novo Nordisk up on FDA obesity-drug approval
+2026-12-21 | markets | bitcoin-longest-bear-market-2026-12 | crypto | - | Bitcoin near $44-45K, more than 60% below its record, in its longest bear market ever
+2026-12-21 | markets | wsb-mentions-2026-12-21 | tech-stocks | - | WSB pulse: quiet weekend, NVDA/SPY/MU still on top; Google mentions jump from #21 to #4
+2026-12-21 | gaming | 007-first-light-sequel-ioi-2026-12 | industry | - | IO Interactive and Amazon MGM confirm a 007 First Light sequel, with Patrick Gibson returning as Bond
+2026-12-21 | gaming | halo-studios-hintze-exit-2026-12 | industry | - | Halo Studios head Pierre Hintze leaves; next Halo is being built at Activision's Methodical Games
+2026-12-21 | gaming | sony-no-rush-ps6-2026-12 | platform | - | Sony CEO: no need to rush PS6 as PS5 passes 100M despite price increases
+2026-12-21 | gaming | steam-replay-2026-new-games-playtime | platform | - | Steam Replay 2026: only 10% of playtime went to new releases, down from 14%
 2026-12-18 | it | nemesiis-worm-ransomware-doj-2026-12 | vulnerability | CVE-2026-142748 | UPDATE: NemesIIS (CVE-2026-142748) now wormable and used for ransomware; 3,000+ IIS servers hit, US DOJ alert system reportedly breached
 2026-12-18 | it | vmware-vcenter-sso-cve-2026-123903 | vulnerability | CVE-2026-123903 | VMware vCenter Server SSO auth bypass exploited, in CISA KEV with Dec 18 deadline (CVE-2026-123903, CVSS 9.8)
 2026-12-18 | it | drupal-jsonapi-cve-2026-154269 | vulnerability | CVE-2026-154269 | Drupal core JSON:API flaw exploited to read restricted data (CVE-2026-154269, SA-CORE-2026-020)
