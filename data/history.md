@@ -2,6 +2,25 @@
 
 date | section | id | category | CVEs | title
 ---|---|---|---|---|---
+2026-12-28 | it | servicenow-ai-platform-cve-2026-138442-kev | vulnerability | CVE-2026-138442 CVE-2026-133518 CVE-2026-129922 | ServiceNow AI Platform sandbox escape exploited as a zero-day, added to CISA KEV (CVE-2026-138442)
+2026-12-28 | it | trellix-hx-console-cve-2026-13403-exploited | vulnerability | CVE-2026-13403 CVE-2026-107105 CVE-2026-107101 | Trellix HX (endpoint security) console flaws exploited to take over appliances; CVSS 10 CVE-2026-13403
+2026-12-28 | it | apple-ios-27-3-1-mobilebackup-cve-2026-145459 | patch | CVE-2026-145459 CVE-2026-114015 | Apple iOS/iPadOS 27.3.1 fixes MobileBackup zero-day used in targeted attacks (CVE-2026-145459), now in CISA KEV
+2026-12-28 | it | debian-anacron-backdoor-cve-2026-159651 | vulnerability | CVE-2026-159651 | Google finds year-old backdoor in Debian's anacron package giving local root; reached Ubuntu 26.10 and Kali (CVE-2026-159651)
+2026-12-28 | it | catdv-movable-type-kev-2026-12-23 | vulnerability | CVE-2026-156441 CVE-2026-156442 CVE-2026-125615 CVE-2026-144980 | Quantum CatDV zero-days (CVE-2026-156441, CVE-2026-156442) and two Movable Type flaws exploited, added to CISA KEV
+2026-12-28 | it | table-online-breach-finland-estonia-2026-12 | breach | - | Finnish restaurant-booking service Table online breached: 1.3-1.6 million diners' data, now used in WhatsApp deposit scams
+2026-12-28 | it | ncsc-fi-nemesiis-80-finnish-breaches-2026-12 | vulnerability | CVE-2026-142748 | UPDATE: NCSC-FI says 80+ breaches or attempts in Finland are tied to the NemesIIS .NET flaw (CVE-2026-142748); fake 'NCSC expert' phone scam
+2026-12-28 | it | nordic-hotel-booking-leaks-scandic-ruka-2026-12 | breach | - | Nordic travel breaches: Scandic hotel bookings leaked via a supplier; Ruka/Pyhä rental supplier also breached
+2026-12-28 | it | digicert-barnes-noble-quickfetch-skimmer-2026-12 | breach | - | Card skimmer planted on DigiCert's checkout via a translation-service script; Barnes & Noble vendor script also tampered
+2026-12-28 | it | nhg-health-singapore-breach-1-1m-2026-12 | breach | - | Singapore's NHG Health: data of 1.1 million people accessed via its CRM; minister says attackers may have used AI tools
+2026-12-28 | it | ai-roundup-2026-12-23-voice | ai | - | AI roundup: OpenAI, Anthropic and Meta push voice assistants; OpenAI's GPT-6.3 Astra for finance; Anthropic's OSS scanner has led to 21,000+ fixes
+2026-12-28 | markets | us-stocks-christmas-week-2026-12-24 | markets | - | Wall Street ends Christmas week higher: S&P 500 +0.71% to 7,430.93 on Dec 24, best close since Nov 13; Dow tops 50,500
+2026-12-28 | markets | us-china-truce-extension-chip-bill-2026-12 | macro | - | US and China extend trade truce six months to July 10, 2027; Congress sends Trump a bill restricting AI-chip sales to China
+2026-12-28 | markets | europe-stocks-pre-christmas-2026-12-23 | markets | - | European stocks rise for a fifth day before Christmas: STOXX 600 +1.0% to 657.07, DAX +1.41%
+2026-12-28 | markets | coinbase-christmas-exploit-2026-12-25 | crypto | - | Coinbase confirms Christmas Day exploit of a deposit-processing bug; analysts trace ~$80-86M in withdrawals; bitcoin near $49K
+2026-12-28 | markets | wsb-mentions-2026-12-28 | tech-stocks | - | WSB pulse: the sub wakes up from Christmas with NVDA back at #1; MSTR rockets from #255 to #5
+2026-12-28 | gaming | xbox-live-outage-2026-12-22 | platform | - | Xbox Live sign-in outage locks players out across console, PC, mobile and cloud for ~6 hours on Dec 22
+2026-12-28 | gaming | uk-charts-pre-christmas-2026-gta-nintendo | industry | - | UK pre-Christmas chart: GTA VI holds #1, EA Sports FC 27 #2, Nintendo takes six of the top 10
+2026-12-28 | gaming | gaming-roundup-2026-12-28 | industry | - | Year-end roundup: GameMaker layoffs and restructuring, Remedy looks back on Control Resonant, six Xbox releases this week
 2026-12-21 | it | barracuda-esg-pingam-kev-2026-12-17 | vulnerability | CVE-2026-151754 CVE-2026-133146 | Barracuda Email Security Gateway command injection (CVE-2026-151754) and PingAM identity flaw (CVE-2026-133146) exploited, added to CISA KEV
 2026-12-21 | it | keycloak-auth-bypass-cve-2026-127227 | vulnerability | CVE-2026-127227 | Critical Keycloak identity-brokering auth bypass (CVE-2026-127227, CVSS 9.6) reportedly exploited to hijack admin accounts
 2026-12-21 | it | supo-russia-signal-hijacking-finland-2026-12 | industry | - | Supo: Russian intelligence is trying to hijack Signal accounts of Finnish officials, defence executives and influencers
