@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-29",
+ "fetched": "2026-12-29T10:19:48.213Z",
+ "source": "https://apewisdom.io/subreddit/wallstreetbets/",
+ "top": [
+  {
+   "rank": 1,
+   "ticker": "SPY",
+   "name": "SPDR S&P 500 ETF Trust",
+   "mentions": 231,
+   "upvotes": 690,
+   "rank24hAgo": 2,
+   "mentions24hAgo": 51
+  },
+  {
+   "rank": 2,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "mentions": 138,
+   "upvotes": 386,
+   "rank24hAgo": 1,
+   "mentions24hAgo": 88
+  },
+  {
+   "rank": 3,
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "mentions": 87,
+   "upvotes": 232,
+   "rank24hAgo": 4,
+   "mentions24hAgo": 21
+  },
+  {
+   "rank": 4,
+   "ticker": "XRX",
+   "name": "Xerox",
+   "mentions": 45,
+   "upvotes": 78,
+   "rank24hAgo": 106,
+   "mentions24hAgo": 1
+  },
+  {
+   "rank": 5,
+   "ticker": "QQQ",
+   "name": "Invesco QQQ ETF",
+   "mentions": 34,
+   "upvotes": 73,
+   "rank24hAgo": 3,
+   "mentions24hAgo": 25
+  },
+  {
+   "rank": 6,
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "mentions": 31,
+   "upvotes": 106,
+   "rank24hAgo": 40,
+   "mentions24hAgo": 3
+  },
+  {
+   "rank": 7,
+   "ticker": "AMD",
+   "name": "AMD",
+   "mentions": 23,
+   "upvotes": 28,
+   "rank24hAgo": 7,
+   "mentions24hAgo": 9
+  },
+  {
+   "rank": 8,
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "mentions": 20,
+   "upvotes": 57,
+   "rank24hAgo": 23,
+   "mentions24hAgo": 5
+  },
+  {
+   "rank": 9,
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "mentions": 19,
+   "upvotes": 111,
+   "rank24hAgo": 16,
+   "mentions24hAgo": 10
+  },
+  {
+   "rank": 10,
+   "ticker": "GPRO",
+   "name": "GoPro",
+   "mentions": 18,
+   "upvotes": 24,
+   "rank24hAgo": 0,
+   "mentions24hAgo": null
+  },
+  {
+   "rank": 11,
+   "ticker": "GOOG",
+   "name": "Alphabet (Google)",
+   "mentions": 16,
+   "upvotes": 84,
+   "rank24hAgo": 6,
+   "mentions24hAgo": 15
+  },
+  {
+   "rank": 12,
+   "ticker": "MAGA",
+   "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
+   "mentions": 15,
+   "upvotes": 42,
+   "rank24hAgo": 28,
+   "mentions24hAgo": 10
+  },
+  {
+   "rank": 13,
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "mentions": 14,
+   "upvotes": 105,
+   "rank24hAgo": 30,
+   "mentions24hAgo": 4
+  },
+  {
+   "rank": 14,
+   "ticker": "AM",
+   "name": "Antero Midstream",
+   "mentions": 13,
+   "upvotes": 35,
+   "rank24hAgo": 187,
+   "mentions24hAgo": 1
+  },
+  {
+   "rank": 15,
+   "ticker": "SLS",
+   "name": "Sellas Life Sciences",
+   "mentions": 13,
+   "upvotes": 26,
+   "rank24hAgo": 21,
+   "mentions24hAgo": 6
+  },
+  {
+   "rank": 16,
+   "ticker": "CRWV",
+   "name": "CoreWeave",
+   "mentions": 13,
+   "upvotes": 20,
+   "rank24hAgo": 31,
+   "mentions24hAgo": 4
+  },
+  {
+   "rank": 17,
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "mentions": 12,
+   "upvotes": 18,
+   "rank24hAgo": 44,
+   "mentions24hAgo": 5
+  },
+  {
+   "rank": 18,
+   "ticker": "ET",
+   "name": "Energy Transfer Partners",
+   "mentions": 12,
+   "upvotes": 19,
+   "rank24hAgo": 27,
+   "mentions24hAgo": 4
+  },
+  {
+   "rank": 19,
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile",
+   "mentions": 12,
+   "upvotes": 79,
+   "rank24hAgo": 22,
+   "mentions24hAgo": 5
+  },
+  {
+   "rank": 20,
+   "ticker": "USAR",
+   "name": "USA Rare Earth",
+   "mentions": 12,
+   "upvotes": 21,
+   "rank24hAgo": 10,
+   "mentions24hAgo": 10
+  },
+  {
+   "rank": 21,
+   "ticker": "EU",
+   "name": "enCore Energy",
+   "mentions": 11,
+   "upvotes": 36,
+   "rank24hAgo": 17,
+   "mentions24hAgo": 9
+  },
+  {
+   "rank": 22,
+   "ticker": "DJT",
+   "name": "Trump Media & Technology Group",
+   "mentions": 11,
+   "upvotes": 20,
+   "rank24hAgo": 326,
+   "mentions24hAgo": 2
+  },
+  {
+   "rank": 23,
+   "ticker": "AAPL",
+   "name": "Apple",
+   "mentions": 10,
+   "upvotes": 34,
+   "rank24hAgo": 24,
+   "mentions24hAgo": 6
+  },
+  {
+   "rank": 24,
+   "ticker": "IT",
+   "name": "Gartner",
+   "mentions": 10,
+   "upvotes": 967,
+   "rank24hAgo": 20,
+   "mentions24hAgo": 6
+  },
+  {
+   "rank": 25,
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "mentions": 10,
+   "upvotes": 20,
+   "rank24hAgo": 14,
+   "mentions24hAgo": 8
+  }
+ ]
+}

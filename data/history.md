@@ -2,6 +2,29 @@
 
 date | section | id | category | CVEs | title
 ---|---|---|---|---|---
+2026-12-29 | it | citrix-endpoint-management-breach-cve-2026-90436 | breach | CVE-2026-90436 | Citrix Endpoint Management cloud breached via CVE-2026-90436: customer data and stored keys copied, rotate everything
+2026-12-29 | it | halopsa-halo2shell-cve-2026-160777 | vulnerability | CVE-2026-160777 | HaloPSA 'Halo2Shell' zero-day exploited: self-hosted servers told to go offline until patched
+2026-12-29 | it | cisa-kev-sonicwall-sma1000-movable-type-2026-12-28 | vulnerability | CVE-2026-152654 CVE-2026-139968 CVE-2026-155261 | CISA KEV adds SonicWall SMA1000 (CVE-2026-152654), another Movable Type flaw and Rocket Terminal Emulator, due Dec 31
+2026-12-29 | it | papercut-ng-mf-chain-2026-12-28 | vulnerability | CVE-2026-160619 CVE-2026-160620 CVE-2026-160616 CVE-2026-160617 CVE-2026-160621 CVE-2026-160618 CVE-2026-150054 CVE-2026-160657 | PaperCut NG/MF: urgent patches after attackers chain up to four flaws for remote code execution
+2026-12-29 | it | basware-breach-finland-invoices-2026-12 | breach | - | Finnish invoicing firm Basware breached: invoice and supplier data taken, payments disrupted at wellbeing counties and companies
+2026-12-29 | it | fimlab-form-service-breach-2026-12 | breach | - | Finnish lab company Fimlab: AI-assisted breach exposes about 500 forms with personal identity codes
+2026-12-29 | it | demon-cookies-m365-aitm-calendar-2026-12 | vulnerability | - | 'Demon Cookies' phishing kit steals Microsoft 365 sessions past MFA and hides links in calendar invites
+2026-12-29 | it | azure-arc-sql-extension-cve-2026-62895 | patch | CVE-2026-62895 | Azure Arc SQL Server extension privilege escalation (CVE-2026-62895, CVSS 8.8): research now published
+2026-12-29 | it | ui-tars-mcp-cve-2026-81735 | vulnerability | CVE-2026-81735 | ByteDance UI-TARS MCP servers exploited (CVE-2026-81735, CVSS 10); three npm packages still unpatched
+2026-12-29 | it | mitel-micollab-acronis-kev-2026-12-18 | vulnerability | CVE-2026-146857 CVE-2026-146859 CVE-2026-146868 CVE-2026-146879 CVE-2026-146888 CVE-2026-155111 CVE-2026-155112 CVE-2026-155117 CVE-2026-152070 CVE-2026-152079 | Missed earlier: eight Mitel MiCollab and two Acronis Backup flaws were added to CISA KEV on Dec 18
+2026-12-29 | it | mistral-vibe-sandbox-breach-2026-12 | breach | - | French AI company Mistral discloses breach of Vibe coding sandboxes; users told to rotate secrets
+2026-12-29 | it | blackboard-sso-breach-outage-2026-12 | breach | - | Blackboard took its learning platform offline worldwide after an SSO breach; most customers are back
+2026-12-29 | it | europe-breaches-krakow-vodafone-uk-2026-12 | breach | - | Europe roundup: Christmas cyberattack cripples Krakow's city services; Vodafone UK breach exposes bank details
+2026-12-29 | it | japan-my-number-portal-breach-2026-12 | breach | - | Japan's My Number Portal breached: about 300,000 people may be affected, online services suspended
+2026-12-29 | it | ai-roundup-2026-12-29 | ai | - | AI roundup: Anthropic pulls hidden Claude Desktop device scanner, Google restricts Gemini code-breaking, OpenAI misses revenue targets
+2026-12-29 | markets | us-stocks-cuba-chips-2026-12-28 | markets | - | Wall Street slips on US strike on Cuba and chip-law worries: S&P 500 -0.16% to 7,418.97, Nasdaq -0.38%
+2026-12-29 | markets | trump-chip-export-act-unsigned-2026-12-28 | macro | - | UPDATE: Trump will let the AI-chip export bill become law without signing it; China weighs rare-earth retaliation
+2026-12-29 | markets | europe-helsinki-stocks-2026-12-28 | markets | - | European stocks extend winning streak: STOXX 600 +0.44%, DAX +0.57%; Helsinki's OMXH25 slips 0.26%
+2026-12-29 | markets | xerox-paper-rally-2026-12-28 | tech-stocks | - | Xerox shares have more than tripled since Dec 16 on the idea that AI hacking will bring back paper
+2026-12-29 | markets | wsb-mentions-2026-12-29 | tech-stocks | - | WSB pulse: SPY takes #1 back from NVDA, and Xerox (yes, Xerox) storms from #106 to #4
+2026-12-29 | gaming | playstation-privacy-policy-ai-training-2026-12 | platform | - | PlayStation privacy policy lets Sony train AI on player data with no dedicated opt-out; Europeans can object
+2026-12-29 | gaming | platinumgames-project-gg-on-hold-2026-12 | industry | - | PlatinumGames puts superhero game Project G.G. on hold with no plan to resume
+2026-12-29 | gaming | gaming-roundup-2026-12-29 | industry | - | Roundup: Cypher Games raises $75M, VRChat sets a Steam record, Warhounds shrinks from 100 GB to 18 GB on Xbox
 2026-12-28 | it | servicenow-ai-platform-cve-2026-138442-kev | vulnerability | CVE-2026-138442 CVE-2026-133518 CVE-2026-129922 | ServiceNow AI Platform sandbox escape exploited as a zero-day, added to CISA KEV (CVE-2026-138442)
 2026-12-28 | it | trellix-hx-console-cve-2026-13403-exploited | vulnerability | CVE-2026-13403 CVE-2026-107105 CVE-2026-107101 | Trellix HX (endpoint security) console flaws exploited to take over appliances; CVSS 10 CVE-2026-13403
 2026-12-28 | it | apple-ios-27-3-1-mobilebackup-cve-2026-145459 | patch | CVE-2026-145459 CVE-2026-114015 | Apple iOS/iPadOS 27.3.1 fixes MobileBackup zero-day used in targeted attacks (CVE-2026-145459), now in CISA KEV
