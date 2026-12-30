@@ -2,6 +2,28 @@
 
 date | section | id | category | CVEs | title
 ---|---|---|---|---|---
+2026-12-30 | it | ivanti-itsm-storm-3429-entra-2026-12 | breach | - | Missed earlier: Ivanti cloud ITSM breach used to enter customers' Entra ID tenants and mailboxes (Storm-3429)
+2026-12-30 | it | cisa-kev-glpi-carel-nu-validator-2026-12-29 | vulnerability | CVE-2026-52728 CVE-2020-15175 CVE-2026-149358 CVE-2026-161211 | CISA KEV adds two GLPI flaws, CAREL boss building controllers and the Nu HTML Checker bug behind the W3C breach, due Jan 1
+2026-12-30 | it | mailcow-sogo-file-read-exploited-2026-12 | vulnerability | - | mailcow: exploited SOGo webmail flaw can open every mailbox on the server, update to 2026-12b
+2026-12-30 | it | heeros-epalkat-breach-finland-2026-12 | breach | - | Finnish payroll service Heeros ePalkat breached: identity codes, bank accounts and salaries of up to 5,000 people
+2026-12-30 | it | basware-breach-update-2026-12-29 | breach | - | UPDATE: Basware breach began Dec 15, and Metsähallitus, Elo, Ramirent, HSY and several cities are among those affected
+2026-12-30 | it | phoenix-contact-cyberattack-2026-12 | breach | - | German industrial automation maker Phoenix Contact shuts down IT after data theft
+2026-12-30 | it | ansible-galaxy-breach-2026-12 | breach | - | Red Hat takes Ansible Galaxy offline after zero-day breach exposes GitHub and API tokens
+2026-12-30 | it | google-gemini-4-code-theft-2026-12 | breach | - | Google: attacker stole code of two Gemini 4 models over Christmas
+2026-12-30 | it | bunkerbuster-linux-ipv6-cve-2026-157642 | vulnerability | CVE-2026-157642 | 'BunkerBuster' Linux kernel flaw lets attackers reach services blocked by IPv6 firewall rules (CVE-2026-157642)
+2026-12-30 | it | dutch-court-meta-glasses-ban-2026-12 | regulation | - | Dutch court halts sales of Meta's camera glasses in the Netherlands over privacy
+2026-12-30 | it | us-breaches-eztaxreturn-omaha-2026-12 | breach | - | US roundup: ezTaxReturn breach affects 2.6 million people; Omaha confirms ransomware data theft
+2026-12-30 | markets | us-stocks-micron-yields-2026-12-29 | markets | - | Wall Street slips for a second day: S&P 500 -0.3% to 7,393.40, Nasdaq -0.6% as Micron drops about 4.5%
+2026-12-30 | markets | europe-helsinki-stocks-2026-12-29 | markets | - | STOXX 600 rises for an eighth day, its longest streak since May 2025; Helsinki's OMXH25 +0.13%
+2026-12-30 | markets | us-10-year-yield-above-5-2026-12-29 | macro | - | US 10-year yield on course for its first year-end above 5% since 2001; Fed minutes due today
+2026-12-30 | markets | moderna-patent-ruling-2026-12-29 | markets | - | Moderna jumps after court shields it from $1.3B in Covid vaccine patent liability; Arbutus sinks
+2026-12-30 | markets | mt-gox-transfer-bitcoin-2026-12-29 | crypto | - | Mt. Gox reportedly moves 34,358 bitcoin (about $1.66B); BTC trades around $48-49K
+2026-12-30 | markets | wsb-mentions-2026-12-30 | tech-stocks | - | WSB pulse: Micron mentions surge 163% on a red day, and Alphabet storms into the top 5 twice
+2026-12-30 | gaming | paradox-mandatory-generative-ai-2026-12 | industry | - | Sweden's Paradox Interactive reportedly makes generative AI use mandatory for staff
+2026-12-30 | gaming | steam-demo-events-next-fest-rules-2026-12 | platform | - | Valve blocks third-party demo festivals meant to replace the cancelled February Next Fest
+2026-12-30 | gaming | gpu-prices-end-of-2026 | hardware | - | Graphics cards end 2026 far above list price as AI demand eats memory supply
+2026-12-30 | gaming | warhammer-dark-heresy-delay-2027-02 | release | - | Warhammer 40,000: Dark Heresy delayed from January 28 to February 25, 2027
+2026-12-30 | gaming | finnish-games-roundup-2026-12-30 | industry | - | Finland roundup: easier state aid for games from January, Rovio's Angry Birds lands in Fortnite, Squad Busters closes
 2026-12-29 | it | citrix-endpoint-management-breach-cve-2026-90436 | breach | CVE-2026-90436 | Citrix Endpoint Management cloud breached via CVE-2026-90436: customer data and stored keys copied, rotate everything
 2026-12-29 | it | halopsa-halo2shell-cve-2026-160777 | vulnerability | CVE-2026-160777 | HaloPSA 'Halo2Shell' zero-day exploited: self-hosted servers told to go offline until patched
 2026-12-29 | it | cisa-kev-sonicwall-sma1000-movable-type-2026-12-28 | vulnerability | CVE-2026-152654 CVE-2026-139968 CVE-2026-155261 | CISA KEV adds SonicWall SMA1000 (CVE-2026-152654), another Movable Type flaw and Rocket Terminal Emulator, due Dec 31

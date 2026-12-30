@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-30",
+  "headline": "Ivanti's cloud ITSM breach lets attackers into customers' Microsoft 365 tenants; GLPI and mailcow flaws exploited; Finnish payroll service Heeros breached and Basware's victim list grows",
+  "headlines": {
+    "markets": "Micron drags Wall Street lower for a second day as the US 10-year yield tops 5%; STOXX 600 logs its longest winning streak since May 2025",
+    "gaming": "Paradox reportedly makes generative AI use mandatory for staff; Warhammer 40K: Dark Heresy slips to February 25"
+  },
+  "items": [
+    {
+      "id": "ivanti-itsm-storm-3429-entra-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "Missed earlier: Ivanti cloud ITSM breach used to enter customers' Entra ID tenants and mailboxes (Storm-3429)",
+      "summary": "Ivanti confirmed that a database of credentials customers had stored in its cloud ITSM platform was accessed, and it took the cloud environments offline. Microsoft says the actor, Storm-3429, used the stolen Entra ID app secrets to sign in to customer tenants, search mailboxes and plant new credentials on other apps. App sign-ins never trigger MFA, and Ivanti cannot rotate the secrets because the apps live in each customer's own tenant. Ivanti says hundreds of customers have reported attempted abuse. The latest status we found, from about Dec 23, gave no date for restoring the service.",
+      "action": "If you use Ivanti cloud ITSM: rotate every credential stored in it (email and identity first) and delete the old secrets. Review Entra audit logs from Dec 17 for new app secrets, certificates, owners and consent grants, and rotate any passwords or keys that were sitting in exposed mailboxes.",
+      "cves": [],
+      "tags": ["ivanti", "microsoft", "entra-id", "m365", "storm-3429"],
+      "sources": [
+        { "title": "Microsoft Security Blog: Storm-3429 targets Ivanti integration credentials for Graph reconnaissance and mailbox access", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/" },
+        { "title": "BleepingComputer: Ivanti shuts down ITSM cloud services after AI-driven cyberattack", "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/" },
+        { "title": "The Hacker News: Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created", "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html" }
+      ]
+    },
+    {
+      "id": "cisa-kev-glpi-carel-nu-validator-2026-12-29",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "CISA KEV adds two GLPI flaws, CAREL boss building controllers and the Nu HTML Checker bug behind the W3C breach, due Jan 1",
+      "summary": "CISA added four exploited flaws on Dec 29. GLPI's GenericObject plugin (CVE-2026-52728) allows PHP code injection and has been chained into unauthenticated remote code execution; an old GLPI file-exposure flaw (CVE-2020-15175) is also on the list. CAREL boss supervisors, used to manage refrigeration and HVAC, have a weak built-in privileged account (CVE-2026-149358). The Nu.Validator flaw (CVE-2026-161211, CVSS 9.8) was used to breach web standards body W3C on Dec 19-20, where password hashes were copied.",
+      "action": "Update GLPI's GenericObject plugin (2.14.16 is the reported fix) and make sure GLPI itself is current. Install CAREL boss Service Pack 1.15.0 and take it off the internet. Update self-hosted Nu HTML Checker to 26.12.22, and change your W3C password if you have an account.",
+      "cves": ["CVE-2026-52728", "CVE-2020-15175", "CVE-2026-149358", "CVE-2026-161211"],
+      "tags": ["cisa-kev", "glpi", "carel", "w3c", "nu-validator"],
+      "sources": [
+        { "title": "CISA: Adds Four Known Exploited Vulnerabilities to Catalog", "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog" },
+        { "title": "The Hacker News: CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach", "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html" },
+        { "title": "Neowin: World Wide Web Consortium (W3C) suffers cyberattack", "url": "https://www.neowin.net/news/world-wide-web-consortium-w3c-suffers-cyberattack-after-attacker-exploits-vulnerability/" }
+      ]
+    },
+    {
+      "id": "mailcow-sogo-file-read-exploited-2026-12",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "mailcow: exploited SOGo webmail flaw can open every mailbox on the server, update to 2026-12b",
+      "summary": "The open-source mail server suite mailcow warns that attackers are exploiting a flaw in its SOGo webmail that lets anyone read files without logging in. Those files can hold credentials that reach every mailbox. SOGo is on by default, so all versions before 2026-12b (released Dec 28) are affected. The SOGo version number is the same before and after the fix, and standalone SOGo reportedly has no fixed upstream release yet.",
+      "action": "Update mailcow to 2026-12b now, and change the Dovecot master password if you set one manually. If you can't update, set SKIP_SOGO=y, which also disables webmail, calendar sync and ActiveSync.",
+      "cves": [],
+      "tags": ["mailcow", "sogo", "email", "open-source"],
+      "sources": [
+        { "title": "The Hacker News: mailcow Warns of Attacks Targeting SOGo Flaw", "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html" },
+        { "title": "Brandefense: mailcow SOGo File Access: Update to 2026-12b Now", "url": "https://brandefense.io/security-news/mailcow-sogo-file-access-2026-12b/" }
+      ]
+    },
+    {
+      "id": "heeros-epalkat-breach-finland-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Finnish payroll service Heeros ePalkat breached: identity codes, bank accounts and salaries of up to 5,000 people",
+      "summary": "Attackers took data on about 40 companies and up to 5,000 people from Heeros' ePalkat payroll service, parent company Finago told Yle on Dec 23. The data includes names, personal identity codes, addresses, account numbers and salary details. Finago says it has contacted affected customers, and that those who got no instructions are not affected as far as it currently knows. Some Heeros services had outages during the investigation.",
+      "action": "If your company uses Heeros ePalkat, check whether Finago has contacted you and inform affected employees. Watch for payroll-themed phishing and requests to change bank details.",
+      "cves": [],
+      "tags": ["finland", "heeros", "finago", "payroll"],
+      "sources": [
+        { "title": "Yle: Heerokseen tehtiin tietoturvamurto", "url": "https://yle.fi/a/74-20263910" },
+        { "title": "Daily Northern: Cyberattack exposes data of up to 5,000 Heeros users", "url": "https://www.dailynorthern.com/43253/cyberattack-exposes-data-of-up-to-5000-heeros-users/" }
+      ]
+    },
+    {
+      "id": "basware-breach-update-2026-12-29",
+      "section": "it",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "UPDATE: Basware breach began Dec 15, and Metsähallitus, Elo, Ramirent, HSY and several cities are among those affected",
+      "summary": "Metsähallitus now says the Basware intrusion began on Dec 15, about six days before it was reportedly detected on Dec 21. The list of affected customers has grown to include Elo, Ramirent, HSY, Varha, Lahti, Hämeenlinna and Lappeenranta, while Elisa says its partners' data may be involved. Customers disagree on whether invoice images and attachments leaked: Varha was told no, while Oma Häme says it is possible. Metsähallitus' systems returned on Dec 28; others were still waiting.",
+      "action": "Check any supplier bank-detail changes received since Dec 18 by calling a known number, and tell accounts payable to be suspicious of urgent or unexpected invoices.",
+      "cves": [],
+      "tags": ["finland", "basware", "invoice-fraud", "supply-chain"],
+      "sources": [
+        { "title": "Dawn: Baswaren tietomurto alkoi jo 15. joulukuuta", "url": "https://dawn.fi/uutiset/2026/12/29/basware-tietomurto-ajankohta-tiedot" },
+        { "title": "Metsähallitus: Ostolasku- ja tilausjärjestelmässä havaittu tietomurto", "url": "https://www.metsa.fi/tiedotteet/metsahallituksen-kayttamassa-ostolasku-ja-tilausjarjestelmassa-havaittu-tietomurto/" }
+      ],
+      "followUpOf": "basware-breach-finland-invoices-2026-12"
+    },
+    {
+      "id": "phoenix-contact-cyberattack-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "German industrial automation maker Phoenix Contact shuts down IT after data theft",
+      "summary": "Phoenix Contact, whose automation and connection products are common in European industry, was attacked on Dec 26 and took its IT systems offline. It says data was stolen and that the activity looked like preparation for ransomware, but it sees no sign so far that critical business data was taken. Disruption is expected through the end of the week. There is no indication that its products are compromised.",
+      "action": "If you buy from or connect to Phoenix Contact: expect delays, review any remote access or integrations, and be wary of emails sent in its name.",
+      "cves": [],
+      "tags": ["germany", "phoenix-contact", "ot", "manufacturing"],
+      "sources": [
+        { "title": "SecurityWeek: Industrial Automation Giant Phoenix Contact Hit by Cyberattack", "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/" }
+      ]
+    },
+    {
+      "id": "ansible-galaxy-breach-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Red Hat takes Ansible Galaxy offline after zero-day breach exposes GitHub and API tokens",
+      "summary": "An attacker used a zero-day in the collection import process to run code on Ansible Galaxy's production systems, starting Dec 7 according to security firm Lava. Lava says public logs exposed 31 Galaxy API tokens and 62 GitHub user tokens, plus admin credentials. The Ansible community team confirmed an incident, took the service offline, rotated credentials and ended all sessions. It is not yet known whether any collections were tampered with.",
+      "action": "Revoke the Ansible Galaxy OAuth app in GitHub, rotate Galaxy API tokens, and review collections pulled since Dec 7. Teams running self-hosted Galaxy NG or Private Automation Hub should watch for a Red Hat advisory, as they reportedly share the import component.",
+      "cves": [],
+      "tags": ["red-hat", "ansible", "github", "supply-chain", "devops"],
+      "sources": [
+        { "title": "SecurityWeek: Red Hat Investigating Ansible Galaxy Hack", "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/" },
+        { "title": "Phoenix Security: Ansible Galaxy Breach: How to Check What You Pulled", "url": "https://phoenix.security/ansible-galaxy-breach/" }
+      ]
+    },
+    {
+      "id": "google-gemini-4-code-theft-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Google: attacker stole code of two Gemini 4 models over Christmas",
+      "summary": "Google says an intruder got into a standalone cloud testing environment on Dec 24-25 through a vulnerability involving an employee credential, and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. It found no tampering, no insider involvement and no unauthorized access to customer, user or training data. Alphabet reported the incident to the US SEC and is working with law enforcement. Google has not said how much code was taken or mentioned model weights.",
+      "action": "",
+      "cves": [],
+      "tags": ["google", "gemini", "ai-security"],
+      "sources": [
+        { "title": "Google: Unauthorized exfiltration from a testing environment", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" },
+        { "title": "CNBC: Google says attacker stole code of Gemini AI models in cyber breach", "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html" }
+      ]
+    },
+    {
+      "id": "bunkerbuster-linux-ipv6-cve-2026-157642",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "'BunkerBuster' Linux kernel flaw lets attackers reach services blocked by IPv6 firewall rules (CVE-2026-157642)",
+      "summary": "A bug dating from 2013 in how the Linux kernel's Netfilter reassembles IPv6 fragments lets remote attackers reach ports that the host firewall should block. It does not bypass the service's own login, and no attacks have been reported. Upstream fixes are in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4. As of about Dec 29, Debian stable, Ubuntu and RHEL were still waiting for packages.",
+      "action": "Install the kernel update when your distribution ships it. Until then, don't rely only on the host firewall for IPv6-reachable servers: filter upstream too, and bind internal services to internal addresses.",
+      "cves": ["CVE-2026-157642"],
+      "tags": ["linux", "kernel", "ipv6", "firewall"],
+      "sources": [
+        { "title": "The Hacker News: New \"BunkerBuster\" Linux Kernel Flaw", "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html" },
+        { "title": "Uptycs: CVE-2026-157642 threat bulletin", "url": "https://www.uptycs.com/resources/threat-bulletins/20261229/cve-2026-157642-linux-kernel-netfilter-ipv6-fragment-reassembly-firewall-bypass" }
+      ]
+    },
+    {
+      "id": "dutch-court-meta-glasses-ban-2026-12",
+      "section": "it",
+      "category": "regulation",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Dutch court halts sales of Meta's camera glasses in the Netherlands over privacy",
+      "summary": "An Amsterdam court ordered Meta on Dec 24 to stop selling its smart glasses in the Netherlands, citing 'large-scale and structural' privacy violations. Meta is also barred from using recordings of people living in the Netherlands to train AI. The order is preliminary and Meta says it will appeal, arguing its safeguards comply with GDPR. The case was brought by consumer and digital rights groups.",
+      "action": "Consider whether your workplace and visitor policies cover camera-equipped smart glasses.",
+      "cves": [],
+      "tags": ["eu", "netherlands", "meta", "gdpr", "privacy"],
+      "sources": [
+        { "title": "TechCrunch: Dutch court bans sale of Meta glasses, citing public privacy risks", "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/" },
+        { "title": "CNBC: Dutch court orders Meta to halt sales of smart glasses in Netherlands", "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html" }
+      ]
+    },
+    {
+      "id": "us-breaches-eztaxreturn-omaha-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "low",
+      "confidence": "confirmed",
+      "title": "US roundup: ezTaxReturn breach affects 2.6 million people; Omaha confirms ransomware data theft",
+      "summary": "Online tax service ezTaxReturn had a breach affecting about 2.6 million people, according to state filings; exposed data includes Social Security numbers and W-2 income details. Separately, the City of Omaha and Douglas County confirmed that the attack behind outages since Dec 13 was ransomware and that data was stolen. The INC Ransom group claims responsibility and set a deadline of around Dec 28-29; we found no reports that the data has been published.",
+      "action": "",
+      "cves": [],
+      "tags": ["usa", "eztaxreturn", "omaha", "ransomware"],
+      "sources": [
+        { "title": "SecurityWeek: ezTaxReturn Data Breach Impacts 2.6 Million People", "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/" },
+        { "title": "WOWT: Cyberattack on Omaha, Douglas County was ransomware attack, officials say", "url": "https://wowt.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/" }
+      ]
+    },
+    {
+      "id": "us-stocks-micron-yields-2026-12-29",
+      "section": "markets",
+      "category": "markets",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Wall Street slips for a second day: S&P 500 -0.3% to 7,393.40, Nasdaq -0.6% as Micron drops about 4.5%",
+      "summary": "The S&P 500 fell 25.57 points to 7,393.40 on Tuesday, the Nasdaq lost 0.6% to 24,936.33 and the Dow was nearly flat at 50,455.94. Micron was the S&P 500's biggest loser, down about 4.5% on worries that memory-chip price growth is slowing. Alphabet closed about 1.6% lower after disclosing the theft of Gemini code. Rising Treasury yields added pressure in thin holiday trade.",
+      "action": "",
+      "cves": [],
+      "tickers": ["MU", "GOOGL"],
+      "tags": ["wall-street", "sp500", "nasdaq", "micron", "alphabet"],
+      "sources": [
+        { "title": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/29/2026", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html" },
+        { "title": "Motley Fool: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/" }
+      ]
+    },
+    {
+      "id": "europe-helsinki-stocks-2026-12-29",
+      "section": "markets",
+      "category": "markets",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "STOXX 600 rises for an eighth day, its longest streak since May 2025; Helsinki's OMXH25 +0.13%",
+      "summary": "The STOXX 600 ended almost flat on Tuesday, up 0.07% at 662.01, but that was enough for an eighth straight gain and left it just below its record close of 664.14 from Nov 13. Energy and banks rose while defensive sectors and luxury fell. Germany's DAX added about 0.15% to roughly 26,494. In Helsinki the OMXH25 edged up 0.13% to about 6,278.",
+      "action": "",
+      "cves": [],
+      "tags": ["europe", "stoxx600", "dax", "helsinki", "omxh25"],
+      "sources": [
+        { "title": "Business Recorder / Reuters: STOXX 600 closes flat but marks longest winning streak in 19 months", "url": "https://www.brecorder.com/news/40455889/stoxx-600-closes-flat-but-marks-longest-winning-streak-in-19-months" },
+        { "title": "Nasdaq: OMXH25 index overview", "url": "https://indexes.nasdaqomx.com/Index/Overview/OMXH25" },
+        { "title": "Investing.com: DAX historical data", "url": "https://www.investing.com/indices/germany-30-historical-data" }
+      ]
+    },
+    {
+      "id": "us-10-year-yield-above-5-2026-12-29",
+      "section": "markets",
+      "category": "macro",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "US 10-year yield on course for its first year-end above 5% since 2001; Fed minutes due today",
+      "summary": "The 10-year Treasury yield touched about 5.10% on Tuesday and has closed above 5% every trading day since Dec 21, compared with 4.18% at the end of 2025. Weak demand at Monday's note auctions and core PCE inflation of 3.4% pushed it up. Futures put the odds of another quarter-point Fed hike on Jan 27 at about 83%. Minutes of the December meeting, when the Fed raised rates to 4.00-4.25%, are due today.",
+      "action": "",
+      "cves": [],
+      "tags": ["fed", "treasuries", "interest-rates", "inflation"],
+      "sources": [
+        { "title": "StockAnalysis: 10-year Treasury yield rises to 5.05%, on course for first year-end above 5% since 2001", "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end" },
+        { "title": "Unbiased Headlines: 10-Year Treasury Yield Hits 5.10% Tuesday", "url": "https://unbiasedheadlines.com/article/10-year-treasury-yield-hits-510-tuesday-up-from-502-at-mondays-close-ahead" }
+      ]
+    },
+    {
+      "id": "moderna-patent-ruling-2026-12-29",
+      "section": "markets",
+      "category": "markets",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "Moderna jumps after court shields it from $1.3B in Covid vaccine patent liability; Arbutus sinks",
+      "summary": "Moderna was up more than 6% in Tuesday's session after a US appeals court ruled it is shielded from $1.3 billion in patent liability tied to Covid vaccine doses sold to the US government. Arbutus, which had sued together with Genevant, fell nearly 23%. Both moves are intraday figures.",
+      "action": "",
+      "cves": [],
+      "tickers": ["MRNA", "ABUS"],
+      "tags": ["moderna", "arbutus", "pharma", "patents"],
+      "sources": [
+        { "title": "CNBC: Stocks making the biggest moves Tuesday: Moderna, Alphabet, SpaceX, Fortinet & more", "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html" }
+      ]
+    },
+    {
+      "id": "mt-gox-transfer-bitcoin-2026-12-29",
+      "section": "markets",
+      "category": "crypto",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "Mt. Gox reportedly moves 34,358 bitcoin (about $1.66B); BTC trades around $48-49K",
+      "summary": "Wallets of the failed exchange Mt. Gox reportedly moved 34,358 BTC, described as the first major transfer in about six months. Such moves raise worries that creditors who get repaid will sell, though a transfer alone doesn't mean a sale. Bitcoin dipped to about $47,650 before recovering to around $49,000, then slipped back toward $48,000 on Tuesday evening.",
+      "action": "",
+      "cves": [],
+      "tickers": ["BTC"],
+      "tags": ["bitcoin", "mt-gox", "crypto"],
+      "sources": [
+        { "title": "KuCoin: Crypto Daily Market Report, December 29, 2026", "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026" },
+        { "title": "Business Upturn: Crypto Markets Fall Broadly as Bitcoin Slips Below $49,000", "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-fall-broadly-on-tuesday-evening-as-bitcoin-slips-below-49-000/" }
+      ]
+    },
+    {
+      "id": "wsb-mentions-2026-12-30",
+      "section": "markets",
+      "category": "tech-stocks",
+      "severity": "meme",
+      "confidence": "reported",
+      "title": "WSB pulse: Micron mentions surge 163% on a red day, and Alphabet storms into the top 5 twice",
+      "summary": "SPY holds #1 with 258 mentions (+12% vs 24h ago), but Micron is breathing down its neck with 226 (+163%) on the day its shares slid. Alphabet takes both #4 and #5: GOOGL has 65 mentions (+261%) and GOOG 58 (+383%, up from #23), the same day Google disclosed the Gemini code theft. SpaceX (SPCX) rockets from #27 to #8 and Palantir from #33 to #11, while NVDA cools 26% to #3. Xerox is still hanging around at #7 with 42 mentions.",
+      "action": "",
+      "cves": [],
+      "tickers": ["SPY", "MU", "NVDA", "GOOGL", "GOOG", "SPCX", "PLTR", "XRX"],
+      "tags": ["wsb", "reddit", "sentiment"],
+      "sources": [
+        { "title": "ApeWisdom: r/wallstreetbets mentions, last 24h", "url": "https://apewisdom.io/subreddit/wallstreetbets/" }
+      ]
+    },
+    {
+      "id": "paradox-mandatory-generative-ai-2026-12",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "Sweden's Paradox Interactive reportedly makes generative AI use mandatory for staff",
+      "summary": "A town hall presentation obtained by Vertical Slice says using generative AI is a 'company direction', not a personal choice, and that opting out is no longer accepted. Some employees fear it will affect pay, promotions and performance reviews. Paradox called parts of the wording 'unnecessarily aggressive' but still expects teams to have a plan for using AI, with flexibility in how they do it.",
+      "action": "",
+      "cves": [],
+      "tags": ["paradox", "sweden", "generative-ai", "europe"],
+      "sources": [
+        { "title": "Game Developer: Paradox Interactive reportedly mandates AI in game development", "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development" }
+      ]
+    },
+    {
+      "id": "steam-demo-events-next-fest-rules-2026-12",
+      "section": "gaming",
+      "category": "platform",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Valve blocks third-party demo festivals meant to replace the cancelled February Next Fest",
+      "summary": "After cancelling February 2027's Steam Next Fest, Valve said on Dec 18 it won't approve third-party Steam events centered on demos, because they would hit the same build-review backlog. Events must now focus on a clear theme, genre or player group. Developers can still publish demos on their own store pages. The next Next Fest runs June 14-21, 2027.",
+      "action": "",
+      "cves": [],
+      "tags": ["steam", "valve", "next-fest", "indie"],
+      "sources": [
+        { "title": "Game Developer: Steam tightens rules around third-party events and eliminates Next Fest replacements", "url": "https://gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements" },
+        { "title": "Kotaku: Valve says demo-focused Steam events won't be approved", "url": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833" }
+      ]
+    },
+    {
+      "id": "gpu-prices-end-of-2026",
+      "section": "gaming",
+      "category": "hardware",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "Graphics cards end 2026 far above list price as AI demand eats memory supply",
+      "summary": "A Dec 27 price snapshot put the cheapest new RTX 5070 at $850 (launch price $549), the RTX 5080 at $1,900 ($999) and the RTX 5090 at $6,900 ($1,999). Rising memory costs are the main cause. These are US prices from tracking sites. Hardware Unboxed estimates many consumer cards could reach 2 to 2.5 times their launch price if memory prices keep climbing.",
+      "action": "",
+      "cves": [],
+      "tags": ["nvidia", "amd", "gpu", "memory", "pc-hardware"],
+      "sources": [
+        { "title": "Windows Forum: RTX 50-Series GPU Prices End 2026 Far Above MSRP", "url": "https://windowsforum.com/news/rtx-50-series-gpu-prices-end-2026-far-above-msrp-as-ai-memory-demand-clouds-2027-outlook.458690/" },
+        { "title": "Notebookcheck: Memory crunch could double GPU prices", "url": "https://www.notebookcheck.net/Memory-crunch-could-double-GPU-prices-while-AMD-and-Nvidia-show-no-sign-to-ease-the-pain.1470965.0.html" }
+      ]
+    },
+    {
+      "id": "warhammer-dark-heresy-delay-2027-02",
+      "section": "gaming",
+      "category": "release",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "Warhammer 40,000: Dark Heresy delayed from January 28 to February 25, 2027",
+      "summary": "Owlcat Games is moving its Warhammer RPG back four weeks on PC, PS5 and Xbox Series X|S to polish it and refine its mechanics. Founder's Packs, which include access to the PC beta, stay on sale until Feb 4, and the beta now closes on Feb 11. A Switch 2 version is planned but has no date.",
+      "action": "",
+      "cves": [],
+      "tags": ["owlcat", "warhammer", "rpg", "delay"],
+      "sources": [
+        { "title": "The Escapist: Owlcat delays Warhammer 40,000: Dark Heresy to February 25", "url": "https://www.escapistmagazine.com/owlcat-delays-warhammer-40000-dark-heresy-to-february-25-and-extends-founders-beta/" },
+        { "title": "RPGamer: Warhammer 40,000: Dark Heresy Pushed to Late February", "url": "https://rpgamer.com/2026/12/warhammer-40000-dark-heresy-pushed-to-late-february/" }
+      ]
+    },
+    {
+      "id": "finnish-games-roundup-2026-12-30",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "info",
+      "confidence": "reported",
+      "title": "Finland roundup: easier state aid for games from January, Rovio's Angry Birds lands in Fortnite, Squad Busters closes",
+      "summary": "From Jan 1, 2027 Finland can introduce support for cultural games without prior European Commission approval, covering up to 100% of eligible pre-production costs and normally up to 50% of production and distribution. Rovio and Team Unite launched Angry Birds: Egg Wars in Fortnite on Dec 16. Supercell scheduled the end of Squad Busters for Dec 14. FakeFish's Frostrail has passed 700,000 wishlists ahead of its Jan 21 release.",
+      "action": "",
+      "cves": [],
+      "tags": ["finland", "rovio", "supercell", "fakefish", "state-aid", "roundup"],
+      "sources": [
+        { "title": "Neogames: Weekly News 51/26", "url": "https://neogames.fi/weekly-news-51-26/" },
+        { "title": "Neogames: Weekly News 50/26", "url": "https://neogames.fi/weekly-news-50-26/" }
+      ]
+    }
+  ]
+}

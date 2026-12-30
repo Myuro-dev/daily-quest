@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-30",
+ "fetched": "2026-12-30T07:44:08.630Z",
+ "source": "https://apewisdom.io/subreddit/wallstreetbets/",
+ "top": [
+  {
+   "rank": 1,
+   "ticker": "SPY",
+   "name": "SPDR S&P 500 ETF Trust",
+   "mentions": 258,
+   "upvotes": 722,
+   "rank24hAgo": 1,
+   "mentions24hAgo": 230
+  },
+  {
+   "rank": 2,
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "mentions": 226,
+   "upvotes": 567,
+   "rank24hAgo": 3,
+   "mentions24hAgo": 86
+  },
+  {
+   "rank": 3,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "mentions": 106,
+   "upvotes": 274,
+   "rank24hAgo": 2,
+   "mentions24hAgo": 143
+  },
+  {
+   "rank": 4,
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "mentions": 65,
+   "upvotes": 149,
+   "rank24hAgo": 14,
+   "mentions24hAgo": 18
+  },
+  {
+   "rank": 5,
+   "ticker": "GOOG",
+   "name": "Alphabet (Google)",
+   "mentions": 58,
+   "upvotes": 176,
+   "rank24hAgo": 23,
+   "mentions24hAgo": 12
+  },
+  {
+   "rank": 6,
+   "ticker": "QQQ",
+   "name": "Invesco QQQ ETF",
+   "mentions": 55,
+   "upvotes": 131,
+   "rank24hAgo": 5,
+   "mentions24hAgo": 32
+  },
+  {
+   "rank": 7,
+   "ticker": "XRX",
+   "name": "Xerox",
+   "mentions": 42,
+   "upvotes": 52,
+   "rank24hAgo": 4,
+   "mentions24hAgo": 43
+  },
+  {
+   "rank": 8,
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "mentions": 38,
+   "upvotes": 350,
+   "rank24hAgo": 27,
+   "mentions24hAgo": 8
+  },
+  {
+   "rank": 9,
+   "ticker": "IT",
+   "name": "Gartner",
+   "mentions": 22,
+   "upvotes": 34,
+   "rank24hAgo": 17,
+   "mentions24hAgo": 12
+  },
+  {
+   "rank": 10,
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "mentions": 21,
+   "upvotes": 52,
+   "rank24hAgo": 7,
+   "mentions24hAgo": 21
+  },
+  {
+   "rank": 11,
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "mentions": 21,
+   "upvotes": 41,
+   "rank24hAgo": 33,
+   "mentions24hAgo": 7
+  },
+  {
+   "rank": 12,
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "mentions": 19,
+   "upvotes": 48,
+   "rank24hAgo": 25,
+   "mentions24hAgo": 10
+  },
+  {
+   "rank": 13,
+   "ticker": "USAR",
+   "name": "USA Rare Earth",
+   "mentions": 16,
+   "upvotes": 26,
+   "rank24hAgo": 11,
+   "mentions24hAgo": 13
+  },
+  {
+   "rank": 14,
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile",
+   "mentions": 15,
+   "upvotes": 79,
+   "rank24hAgo": 30,
+   "mentions24hAgo": 6
+  },
+  {
+   "rank": 15,
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "mentions": 15,
+   "upvotes": 103,
+   "rank24hAgo": 19,
+   "mentions24hAgo": 11
+  },
+  {
+   "rank": 16,
+   "ticker": "META",
+   "name": "Meta Platforms (Facebook)",
+   "mentions": 13,
+   "upvotes": 24,
+   "rank24hAgo": 55,
+   "mentions24hAgo": 5
+  },
+  {
+   "rank": 17,
+   "ticker": "AMD",
+   "name": "AMD",
+   "mentions": 12,
+   "upvotes": 26,
+   "rank24hAgo": 9,
+   "mentions24hAgo": 23
+  },
+  {
+   "rank": 18,
+   "ticker": "ET",
+   "name": "Energy Transfer Partners",
+   "mentions": 11,
+   "upvotes": 21,
+   "rank24hAgo": 24,
+   "mentions24hAgo": 12
+  },
+  {
+   "rank": 19,
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "mentions": 10,
+   "upvotes": 75,
+   "rank24hAgo": 6,
+   "mentions24hAgo": 29
+  },
+  {
+   "rank": 20,
+   "ticker": "SOXL",
+   "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
+   "mentions": 10,
+   "upvotes": 15,
+   "rank24hAgo": 37,
+   "mentions24hAgo": 6
+  },
+  {
+   "rank": 21,
+   "ticker": "GME",
+   "name": "GameStop",
+   "mentions": 10,
+   "upvotes": 47,
+   "rank24hAgo": 38,
+   "mentions24hAgo": 7
+  },
+  {
+   "rank": 22,
+   "ticker": "DJT",
+   "name": "Trump Media & Technology Group",
+   "mentions": 10,
+   "upvotes": 24,
+   "rank24hAgo": 20,
+   "mentions24hAgo": 13
+  },
+  {
+   "rank": 23,
+   "ticker": "NBIS",
+   "name": "Nebius Group",
+   "mentions": 10,
+   "upvotes": 74,
+   "rank24hAgo": 21,
+   "mentions24hAgo": 7
+  },
+  {
+   "rank": 24,
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "mentions": 9,
+   "upvotes": 16,
+   "rank24hAgo": 12,
+   "mentions24hAgo": 15
+  },
+  {
+   "rank": 25,
+   "ticker": "NYT",
+   "name": "New York Times",
+   "mentions": 9,
+   "upvotes": 52,
+   "rank24hAgo": 197,
+   "mentions24hAgo": 1
+  }
+ ]
+}
