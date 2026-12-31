@@ -2,6 +2,29 @@
 
 date | section | id | category | CVEs | title
 ---|---|---|---|---|---
+2026-12-31 | it | cisa-kev-vcenter-papercut-2026-12-30 | vulnerability | CVE-2026-149566 CVE-2026-94182 CVE-2026-160616 CVE-2026-160618 CVE-2026-160619 | CISA KEV adds exploited VMware vCenter flaw (CVE-2026-149566) and four PaperCut flaws, due Jan 2
+2026-12-31 | it | trellix-hx-kev-2026-12-30 | vulnerability | CVE-2026-13403 CVE-2026-107101 CVE-2026-107105 | UPDATE: Trellix HX console flaws now in CISA KEV with a January 2 deadline (CVE-2026-13403)
+2026-12-31 | it | halopsa-patch-released-cve-2026-160777-2026-12-30 | patch | CVE-2026-160777 CVE-2026-160778 | UPDATE: HaloPSA 'Halo2Shell' now patched (CVE-2026-160777): install 2.250.115 on self-hosted servers
+2026-12-31 | it | citrix-netscaler-cve-2026-19490-mass-exploitation-2026-12 | vulnerability | CVE-2026-19490 | Citrix NetScaler: attacker took 94 login sessions in 8 seconds with an August flaw (CVE-2026-19490)
+2026-12-31 | it | vmware-vmsa-2026-0012-vm-escape-cve-2026-149556 | patch | CVE-2026-149556 | Missed earlier: VMware ESX, Workstation and Fusion patches fix guest-to-host escapes (CVE-2026-149556, CVSS 9.3)
+2026-12-31 | it | ncsc-fi-500-breaches-december-2026 | industry | - | NCSC-FI: more than 500 breaches or attempts reported in Finland in December alone
+2026-12-31 | it | motonet-twice-rental-breach-finland-2026-12 | breach | - | UPDATE: Motonet rental customers also hit by the Twice supplier breach that affected Ruka and Pyhä
+2026-12-31 | it | aspia-sharepoint-breach-finland-norway-2026-12 | breach | - | Missed earlier: accounting firm Aspia had data stolen from its SharePoint Online in Finland and Norway
+2026-12-31 | it | rs-group-cyberattack-2026-12-30 | breach | - | UK industrial supplier RS Group hit by cyberattack in Europe and Asia; cost could reach £100M in revenue
+2026-12-31 | it | glibc-output-charset-lpe-cve-2026-136270 | vulnerability | CVE-2026-136270 | 26-year-old glibc flaw gives local users root on most major Linux distributions (CVE-2026-136270)
+2026-12-31 | it | apache-foundation-breach-syncope-cve-2026-149407 | breach | CVE-2026-149407 | Apache Software Foundation breached through a public Syncope demo (CVE-2026-149407)
+2026-12-31 | it | p7-iphone-stealer-brand-logos-2026-12 | vulnerability | - | 'P7' malware reportedly on thousands of iPhones, stealing passwords and crypto wallets
+2026-12-31 | it | anthropic-foiled-intrusion-google-breach-2026-12-30 | ai | - | UPDATE: Anthropic reportedly blocked break-in attempts similar to Google's Gemini code theft
+2026-12-31 | it | breach-roundup-oscar-health-wyoming-lantern-2026-12-30 | breach | - | Breach roundup: Oscar Health 8.1 million people, Wyoming state of emergency, Lantern VPN signing keys
+2026-12-31 | markets | us-stocks-third-loss-2026-12-30 | markets | - | Wall Street falls for a third day: S&P 500 -0.8% to 7,331.44, Dow -1% and back below 50,000
+2026-12-31 | markets | fed-minutes-more-hikes-2026-12-30 | macro | - | Fed minutes: almost all officials expect more rate hikes, and some are open to bigger steps
+2026-12-31 | markets | europe-helsinki-stocks-2026-12-30 | markets | - | European stocks edge up again: STOXX 600 around 663, DAX ends 2026 +0.35% on the day; Helsinki up about 7% for the year
+2026-12-31 | markets | cybersecurity-stocks-rally-2026-12-30 | tech-stocks | - | Cybersecurity shares rally as hacks pile up: Palo Alto Networks hits a record, RS Group slides
+2026-12-31 | markets | wsb-mentions-2026-12-31 | tech-stocks | - | WSB pulse: cyber fever hits the sub as Palo Alto jumps from #42 to #7 and BlackBerry rises from the dead
+2026-12-31 | gaming | gta-vi-65-million-estimate-2026-12-29 | industry | - | GTA VI estimated at 65.4 million copies and $5.7 billion by December 28
+2026-12-31 | gaming | ps-plus-game-pass-january-2027 | platform | - | January subscriptions: PS Plus gets Ghost of Yōtei Legends and Kena; Game Pass has six dated games so far
+2026-12-31 | gaming | games-layoffs-2026-year-total | industry | - | Games industry lost nearly 14,000 jobs in 2026, and one forecast sees up to 20,000 in 2027
+2026-12-31 | gaming | gaming-roundup-2026-12-31 | release | - | Roundup: S.T.A.L.K.E.R. 2 teases its next chapter, Helsinki's Kokoon Games finds a publisher, Street Fighter turns 40
 2026-12-30 | it | ivanti-itsm-storm-3429-entra-2026-12 | breach | - | Missed earlier: Ivanti cloud ITSM breach used to enter customers' Entra ID tenants and mailboxes (Storm-3429)
 2026-12-30 | it | cisa-kev-glpi-carel-nu-validator-2026-12-29 | vulnerability | CVE-2026-52728 CVE-2020-15175 CVE-2026-149358 CVE-2026-161211 | CISA KEV adds two GLPI flaws, CAREL boss building controllers and the Nu HTML Checker bug behind the W3C breach, due Jan 1
 2026-12-30 | it | mailcow-sogo-file-read-exploited-2026-12 | vulnerability | - | mailcow: exploited SOGo webmail flaw can open every mailbox on the server, update to 2026-12b

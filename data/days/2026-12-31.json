@@ -1,0 +1,687 @@
+{
+  "date": "2026-12-31",
+  "headline": "CISA gives until January 2 to fix exploited vCenter, PaperCut and Trellix flaws; HaloPSA patch is out; NCSC-FI counts 500+ breaches or attempts in Finland in December",
+  "headlines": {
+    "markets": "Wall Street falls for a third day as Fed minutes point to more hikes, while cybersecurity shares rally; European stocks edge up again",
+    "gaming": "GTA VI estimated at 65.4 million copies sold; PlayStation Plus opens 2027 with Ghost of Yōtei Legends"
+  },
+  "items": [
+    {
+      "id": "cisa-kev-vcenter-papercut-2026-12-30",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "CISA KEV adds exploited VMware vCenter flaw (CVE-2026-149566) and four PaperCut flaws, due Jan 2",
+      "summary": "These are five of the eight exploited flaws CISA added on Dec 30. The new name is vCenter: CVE-2026-149566 (CVSS 7.2) lets someone who already has vCenter admin rights run operating system commands on the server. The PaperCut set includes three flaws from this week's urgent patches plus CVE-2026-94182, a Release Station flaw that gives an unauthenticated attacker a valid token and was already fixed in November.",
+      "action": "Update vCenter to 8.0 U3n, 9.0.2.0400 or 9.1.2.0100 (8.0 U3m is not enough). Update PaperCut NG/MF to 25.0.15 or 26.0.8 and check the vendor's extra configuration steps for CVE-2026-94182.",
+      "cves": [
+        "CVE-2026-149566",
+        "CVE-2026-94182",
+        "CVE-2026-160616",
+        "CVE-2026-160618",
+        "CVE-2026-160619"
+      ],
+      "tags": [
+        "cisa-kev",
+        "vmware",
+        "vcenter",
+        "papercut"
+      ],
+      "sources": [
+        {
+          "title": "CISA: Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "Secure.com: vCenter Sendmail Vulnerability Hits CISA KEV, and Last Month's U3m Patch Won't Stop It",
+          "url": "https://www.secure.com/news/vcenter-sendmail-vulnerability"
+        },
+        {
+          "title": "HOL: PaperCut's Release Station flaw was fixed in November, and upgraded servers also need two config changes",
+          "url": "https://hol.org/blog/cve-2026-94182-papercut-release-station-token"
+        }
+      ],
+      "followUpOf": "papercut-ng-mf-chain-2026-12-28"
+    },
+    {
+      "id": "trellix-hx-kev-2026-12-30",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "UPDATE: Trellix HX console flaws now in CISA KEV with a January 2 deadline (CVE-2026-13403)",
+      "summary": "The other three flaws in CISA's Dec 30 batch are in the Trellix HX endpoint security console, and CISA says each can be chained with the others. Trellix confirmed attacks earlier in December and began pushing fixes to appliances automatically on Dec 12. Version 10.0.5 and everything before it is affected.",
+      "action": "Don't assume the automatic fix arrived: check hotfix and Security Content versions on every HX and HX-DMZ appliance against Trellix's advisory, and look for signs of compromise from before the update.",
+      "cves": [
+        "CVE-2026-13403",
+        "CVE-2026-107101",
+        "CVE-2026-107105"
+      ],
+      "tags": [
+        "trellix",
+        "cisa-kev",
+        "edr"
+      ],
+      "sources": [
+        {
+          "title": "CISA: Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "ForeThreat: CISA adds three exploited Trellix HX Console flaws to its KEV catalog",
+          "url": "https://forethreat.com/news/trellix-hx-zero-day-exploited-cve-2026-13403/"
+        }
+      ],
+      "followUpOf": "trellix-hx-console-cve-2026-13403-exploited"
+    },
+    {
+      "id": "halopsa-patch-released-cve-2026-160777-2026-12-30",
+      "section": "it",
+      "category": "patch",
+      "severity": "critical",
+      "confidence": "confirmed",
+      "title": "UPDATE: HaloPSA 'Halo2Shell' now patched (CVE-2026-160777): install 2.250.115 on self-hosted servers",
+      "summary": "Fixed versions of the HaloPSA service desk platform are now available: 2.250.115 (stable) and 2.264.9 (beta). They also fix a second flaw, CVE-2026-160778. Halo says its cloud instances were patched on Dec 28, but confirms attacks on some unpatched self-hosted servers. Working exploit code was published on Dec 27, before a patch existed.",
+      "action": "Self-hosted: install the fixed version from the Halo customer portal before putting the server back online, and check for compromise since Dec 27. If you can't update yet, keep it offline or block POST requests to /api/tickets. Ask your MSP if it uses HaloPSA.",
+      "cves": [
+        "CVE-2026-160777",
+        "CVE-2026-160778"
+      ],
+      "tags": [
+        "halopsa",
+        "msp",
+        "zero-day"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek: HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+        },
+        {
+          "title": "Tuskira: CVE-2026-160777 Halo2Shell: HaloPSA attacks, fix and checks",
+          "url": "https://www.tuskira.ai/advisories/halopsa-halo2shell"
+        }
+      ],
+      "followUpOf": "halopsa-halo2shell-cve-2026-160777"
+    },
+    {
+      "id": "citrix-netscaler-cve-2026-19490-mass-exploitation-2026-12",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "critical",
+      "confidence": "reported",
+      "title": "Citrix NetScaler: attacker took 94 login sessions in 8 seconds with an August flaw (CVE-2026-19490)",
+      "summary": "SOCRadar found an attacker's exposed working folder showing a Dec 24 scan of 9,337 NetScaler systems in 69 countries. It flagged 98 as vulnerable, and 94 of those handed over a valid session cookie. The authentication bypass was patched in August and has been on CISA's exploited list since September. Patching does not end a session that has already been stolen.",
+      "action": "Check that every NetScaler runs a current build: the first fixed versions (14.1-73.32 and 13.1-63.21) lack later security fixes. End all active sessions after updating, and review logins if you patched late.",
+      "cves": [
+        "CVE-2026-19490"
+      ],
+      "tags": [
+        "citrix",
+        "netscaler",
+        "vpn"
+      ],
+      "sources": [
+        {
+          "title": "SOCRadar: CVE-2026-19490 Mass Exploitation Hits 94 NetScaler Endpoints",
+          "url": "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/"
+        },
+        {
+          "title": "The Hacker News: Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        }
+      ]
+    },
+    {
+      "id": "vmware-vmsa-2026-0012-vm-escape-cve-2026-149556",
+      "section": "it",
+      "category": "patch",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Missed earlier: VMware ESX, Workstation and Fusion patches fix guest-to-host escapes (CVE-2026-149556, CVSS 9.3)",
+      "summary": "Broadcom's Dec 17 advisory VMSA-2026-0012 fixes 13 flaws, three of them critical. CVE-2026-149556, in the virtual graphics device, lets an admin inside a virtual machine with 3D graphics enabled run code on the host. We found no reports of attacks using it, but the vCenter flaw CISA listed on Dec 30 comes from the same advisory.",
+      "action": "Schedule ESX host updates together with vCenter: ESXi 8.0 U3m, 9.0.2.0200 or 9.1.2.0 are the reported fixed versions. Update Workstation and Fusion to 26H2. Start with hosts running VDI or other 3D-enabled guests, and confirm builds in Broadcom's advisory.",
+      "cves": [
+        "CVE-2026-149556"
+      ],
+      "tags": [
+        "vmware",
+        "esx",
+        "broadcom",
+        "vm-escape"
+      ],
+      "sources": [
+        {
+          "title": "ForeThreat: Broadcom patches 13 VMware flaws in VMSA-2026-0012, including three critical guest-to-host bugs",
+          "url": "https://forethreat.com/news/vmware-vmsa-2026-0012-esx-vcenter-workstation-fusion-critical-vm-escape/"
+        },
+        {
+          "title": "Rescana: Broadcom VMware ESX Flaw Lets a Guest Run Code on the Host",
+          "url": "https://www.rescana.com/post/vmware-esx-cve-2026-149556-svga-flaw-lets-a-guest-run-code-on-the-host-update-now"
+        }
+      ]
+    },
+    {
+      "id": "ncsc-fi-500-breaches-december-2026",
+      "section": "it",
+      "category": "industry",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "NCSC-FI: more than 500 breaches or attempts reported in Finland in December alone",
+      "summary": "Kyberturvallisuuskeskus says breach reports rose significantly in 2026 and sped up toward the end of the year. It links the growth to AI, used both by criminals and to discover vulnerabilities. Its advice focuses on internet-facing services and edge devices, remote access and credentials left in code repositories.",
+      "action": "Use NCSC-FI's list as a holiday check: patch edge devices, take unneeded services off the internet, require MFA for all remote access, remove secrets from code repositories and rotate leaked ones, and watch logs for disabled security tools or unusual outbound traffic.",
+      "cves": [],
+      "tags": [
+        "finland",
+        "ncsc-fi",
+        "traficom",
+        "ai"
+      ],
+      "sources": [
+        {
+          "title": "Mobiili.fi: Yli 500 iskua Suomessa",
+          "url": "https://mobiili.fi/2026/12/30/yli-500-iskua-suomessa-kyberturvallisuuskeskukselta-vakava-kehotus/"
+        },
+        {
+          "title": "Verkkouutiset: Hurja luku tietomurroista julki",
+          "url": "https://www.verkkouutiset.fi/a/hurja-luku-tietomurroista-julki/"
+        }
+      ]
+    },
+    {
+      "id": "motonet-twice-rental-breach-finland-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "UPDATE: Motonet rental customers also hit by the Twice supplier breach that affected Ruka and Pyhä",
+      "summary": "Motonet told customers on Dec 30 that outsiders accessed data at Twice, which runs its rental bookings and billing, mainly for Motokärry trailers. Names, contact details, billing addresses, card type and the last four card digits may have leaked. Full card numbers, security codes and passwords did not, according to Motonet. The number of people affected has not been given.",
+      "action": "If you have rented from Motonet, be wary of messages asking you to verify your identity or log in with bank credentials.",
+      "cves": [],
+      "tags": [
+        "finland",
+        "motonet",
+        "twice",
+        "supply-chain"
+      ],
+      "sources": [
+        {
+          "title": "AfterDawn: Motonet joutui tietomurron kohteeksi",
+          "url": "https://dawn.fi/uutiset/2026/12/30/motonet-tietomurto"
+        },
+        {
+          "title": "Länsi-Savo: Motonetin asiakkaiden tietoja vuotanut ulkopuoliselle",
+          "url": "https://www.lansi-savo.fi/uutissuomalainen/10084041"
+        }
+      ],
+      "followUpOf": "nordic-hotel-booking-leaks-scandic-ruka-2026-12"
+    },
+    {
+      "id": "aspia-sharepoint-breach-finland-norway-2026-12",
+      "section": "it",
+      "category": "breach",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Missed earlier: accounting firm Aspia had data stolen from its SharePoint Online in Finland and Norway",
+      "summary": "Aspia said on Dec 17 that a criminal group accessed limited parts of its internal SharePoint Online environment. It describes the case as data theft, not ransomware: nothing was encrypted and the access has been blocked. The leaked data is mostly names and email addresses, with no login credentials. It adds to a run of December breaches at Finnish finance and payroll suppliers, including Basware and Heeros.",
+      "action": "If Aspia handles your accounting or payroll, warn staff about messages in its name and confirm any change to payment details by phone.",
+      "cves": [],
+      "tags": [
+        "finland",
+        "norway",
+        "aspia",
+        "sharepoint",
+        "m365"
+      ],
+      "sources": [
+        {
+          "title": "Taloushallintoliitto: Tietoturvahyökkäykset eivät kunnioita joululomaa",
+          "url": "https://taloushallintoliitto.fi/tietoturvahyokkaykset-eivat-kunnioita-joululomaa-tarkista-nama-asiat-tietoturvasta/"
+        }
+      ]
+    },
+    {
+      "id": "rs-group-cyberattack-2026-12-30",
+      "section": "it",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "UK industrial supplier RS Group hit by cyberattack in Europe and Asia; cost could reach £100M in revenue",
+      "summary": "RS Group, a major distributor of electronics and industrial parts, disclosed a cyber incident affecting its EMEA and Asia Pacific operations. Web shops taken offline as a precaution are back and distribution centres kept running, but other services will return in stages over the coming weeks. It expects a one-off revenue hit of no more than £100 million. Reports give no cause and do not say whether customer data was accessed. It follows last week's attack on Germany's Phoenix Contact.",
+      "action": "If you order from RS, expect delays and check any invoice or bank-detail changes sent in its name.",
+      "cves": [],
+      "tags": [
+        "rs-group",
+        "uk",
+        "supply-chain"
+      ],
+      "sources": [
+        {
+          "title": "Yahoo Finance: RS Group flags cyber incident hitting EMEA and Asia Pacific ops",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rs-group-flags-cyber-incident-080541383.html"
+        },
+        {
+          "title": "Hacked.com: RS Group warns cyber incident could cost £100m in sales",
+          "url": "https://hacked.com/news/rs-group-cyber-incident-ordering-revenue/"
+        }
+      ]
+    },
+    {
+      "id": "glibc-output-charset-lpe-cve-2026-136270",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "26-year-old glibc flaw gives local users root on most major Linux distributions (CVE-2026-136270)",
+      "summary": "The GNU C Library passes on an unsafe environment variable (OUTPUT_CHARSET) to privileged programs such as su and sudo. Researchers at Wakefield gained root on default installs of Debian, Ubuntu Desktop, RHEL 8 and 9, Fedora, Amazon Linux 2023 and others. Versions 2.2 to 2.44 are affected, and a fix has been available upstream since Dec 8. The attacker needs a local account, the researchers have not released an exploit, and we found no reports of attacks.",
+      "action": "Install your distribution's glibc update and reboot. Start with shared servers, build machines and any host where many people or services have shell access.",
+      "cves": [
+        "CVE-2026-136270"
+      ],
+      "tags": [
+        "linux",
+        "glibc",
+        "privilege-escalation"
+      ],
+      "sources": [
+        {
+          "title": "The Hacker News: 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+          "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+        },
+        {
+          "title": "SecurityOnline: CVE-2026-136270: glibc Privilege Escalation Fixed in 2.45",
+          "url": "https://securityonline.info/cve-2026-136270-glibc-privilege-escalation/"
+        }
+      ]
+    },
+    {
+      "id": "apache-foundation-breach-syncope-cve-2026-149407",
+      "section": "it",
+      "category": "breach",
+      "severity": "high",
+      "confidence": "confirmed",
+      "title": "Apache Software Foundation breached through a public Syncope demo (CVE-2026-149407)",
+      "summary": "An intruder reached some internal systems, backups and the credentials stored in them, the foundation says. The way in was a public demo of the identity tool Apache Syncope that offered admin logins for testing, combined with a flaw in its ConnId CMD connector. The intrusion was found on Dec 8 and credentials have been replaced. The foundation does not believe any project's source code or releases were affected; it has not said whether data was copied.",
+      "action": "If you run Apache Syncope, install the Dec 21 security fixes. Also look for public demo or test systems of your own that share a network or credentials with production.",
+      "cves": [
+        "CVE-2026-149407"
+      ],
+      "tags": [
+        "apache",
+        "syncope",
+        "open-source"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer: Apache Software Foundation discloses breach, resets credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        },
+        {
+          "title": "The CyberSec Guru: Apache Syncope Breach: Hackers Used a Public Admin Login",
+          "url": "https://thecybersecguru.com/news/apache-syncope-breach-cve-2026-149407/"
+        }
+      ]
+    },
+    {
+      "id": "p7-iphone-stealer-brand-logos-2026-12",
+      "section": "it",
+      "category": "vulnerability",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "'P7' malware reportedly on thousands of iPhones, stealing passwords and crypto wallets",
+      "summary": "The malware finds its control servers by reading data hidden in images of brand logos such as Nike and Facebook, stored in public cloud buckets. The estimate of thousands of phones in 90+ countries comes from network traffic; iVerify, which published an analysis, says it has not examined an infected device. Amazon has shut down its buckets, but some at Alibaba and Tencent were still up on Dec 28. Reports do not tie P7 to an exact range of iOS versions.",
+      "action": "Require a current iOS version in Intune or your MDM, and flag devices that are behind.",
+      "cves": [],
+      "tags": [
+        "apple",
+        "ios",
+        "infostealer",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "title": "iVerify: iPhone Stealer Hides Its Server List in Nike and Facebook Logos",
+          "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+        },
+        {
+          "title": "The Hacker News: Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-foiled-intrusion-google-breach-2026-12-30",
+      "section": "it",
+      "category": "ai",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "UPDATE: Anthropic reportedly blocked break-in attempts similar to Google's Gemini code theft",
+      "summary": "A single unnamed source told Reuters that Anthropic stopped attempts resembling the intrusion Google disclosed on Dec 29, and that nothing appears to have been stolen. Reuters could not establish whether the same attacker was behind both. Google itself says it knows of other attempts to steal model code from AI companies, without naming them.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "anthropic",
+        "google",
+        "gemini",
+        "ai-security"
+      ],
+      "sources": [
+        {
+          "title": "Reuters via US News: Anthropic Saw Unsuccessful Hacking Attempts Around Same Time as Google AI Breach, Source Says",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says"
+        }
+      ],
+      "followUpOf": "google-gemini-4-code-theft-2026-12"
+    },
+    {
+      "id": "breach-roundup-oscar-health-wyoming-lantern-2026-12-30",
+      "section": "it",
+      "category": "breach",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Breach roundup: Oscar Health 8.1 million people, Wyoming state of emergency, Lantern VPN signing keys",
+      "summary": "US insurer Oscar Health says three separate incidents exposed data on 8.1 million people, including Social Security numbers. Wyoming became the fourth US state to declare a cyber emergency in December, after four attacks that disrupted services; officials confirmed that personal data was stolen. Lantern VPN lost Android and Linux signing keys in a mid-December breach, and Android apps downloaded directly from Lantern are still signed with an exposed key.",
+      "action": "Lantern users on Android: install only from Google Play, not from direct APK downloads.",
+      "cves": [],
+      "tags": [
+        "oscar-health",
+        "wyoming",
+        "lantern",
+        "vpn"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek: Oscar Health Data Breaches Impact 8.1 Million People",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        },
+        {
+          "title": "SecurityWeek: Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+        },
+        {
+          "title": "CyberInsider: Lantern VPN breach exposes Android and Linux signing keys",
+          "url": "https://cyberinsider.com/lantern-vpn-data-breach-signing-keys-exposed/"
+        }
+      ]
+    },
+    {
+      "id": "us-stocks-third-loss-2026-12-30",
+      "section": "markets",
+      "category": "markets",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Wall Street falls for a third day: S&P 500 -0.8% to 7,331.44, Dow -1% and back below 50,000",
+      "summary": "The Dow lost 493.43 points to 49,962.51 and the Nasdaq fell 0.8% to 24,729.82 on Wednesday, while smaller companies did worse, with the Russell 2000 down 1.5%. Nvidia slid 2.5% and Alphabet 1.2% in light holiday trading. For the year, the S&P 500 is up 7.1%, the Nasdaq 6.4% and the Dow 4%. US markets are closed on Friday, January 1.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "NVDA",
+        "GOOGL"
+      ],
+      "tags": [
+        "us-stocks",
+        "sp500",
+        "nasdaq",
+        "dow"
+      ],
+      "sources": [
+        {
+          "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/30/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+        },
+        {
+          "title": "Toledo Blade: Wall Street's losses mount in final stretch of 2026",
+          "url": "https://www.toledoblade.com/business/stock-market/2026/12/30/wall-street-losses-mount-final-stretch-2026-u-s-stocks-fall/stories/20261230098"
+        }
+      ]
+    },
+    {
+      "id": "fed-minutes-more-hikes-2026-12-30",
+      "section": "markets",
+      "category": "macro",
+      "severity": "medium",
+      "confidence": "confirmed",
+      "title": "Fed minutes: almost all officials expect more rate hikes, and some are open to bigger steps",
+      "summary": "Minutes of the December 8-9 meeting show that nearly all participants think further increases are likely to be appropriate. Some said the Fed may need to move by more than its usual quarter point. The 12-0 vote in December took rates to 4.00-4.25%. Officials said progress on inflation had stalled, but also noted that earlier hikes are still working their way through the economy.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "fed",
+        "interest-rates",
+        "inflation"
+      ],
+      "sources": [
+        {
+          "title": "CNBC: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        },
+        {
+          "title": "Bloomberg: Fed Officials Unanimous on December Rate Hike, Signal More Increases Likely",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+        }
+      ],
+      "followUpOf": "fed-hike-2026-12-09"
+    },
+    {
+      "id": "europe-helsinki-stocks-2026-12-30",
+      "section": "markets",
+      "category": "markets",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "European stocks edge up again: STOXX 600 around 663, DAX ends 2026 +0.35% on the day; Helsinki up about 7% for the year",
+      "summary": "The STOXX 600 rose about 0.1-0.2% on Wednesday (sources differ slightly on the close) and was on track for its best month since April. Germany's DAX closed its final session of 2026 at about 26,585. Helsinki's OMXH25 inched up to about 6,298. Uutissuomalainen's year-end review puts Helsinki's general index up just over 7.2% for 2026, with Nokia up more than 40%, Neste up about 15%, Nordea roughly flat and UPM down about 11%.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "NOKIA",
+        "NESTE",
+        "NDA-FI",
+        "UPM"
+      ],
+      "tags": [
+        "europe",
+        "helsinki",
+        "stoxx600",
+        "dax",
+        "omxh25"
+      ],
+      "sources": [
+        {
+          "title": "Keskisuomalainen: Helsingin pörssi nousi vuodessa reilut seitsemän prosenttia",
+          "url": "https://www.ksml.fi/uutissuomalainen/10083671"
+        },
+        {
+          "title": "Edge Consultancy: Europe Market Wrap 30 December",
+          "url": "https://edgeconsultancykw.com/europe-market-wrap-30-december-2026/"
+        },
+        {
+          "title": "Nasdaq: OMXH25 index overview",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/OMXH25"
+        },
+        {
+          "title": "WHBL / Reuters: European shares set for best month since April",
+          "url": "https://whbl.com/2026/12/30/european-shares-set-for-best-month-since-april-fed-minutes-eyed/"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity-stocks-rally-2026-12-30",
+      "section": "markets",
+      "category": "tech-stocks",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "Cybersecurity shares rally as hacks pile up: Palo Alto Networks hits a record, RS Group slides",
+      "summary": "Palo Alto Networks and CrowdStrike were each up roughly 5% during Wednesday's session while the wider market fell; Okta, Zscaler and Fortinet also rose. Benzinga counted about $61 billion in added market value across eight security companies by midday. Reports tie the move to the Gemini code theft and Wyoming's cyber emergency. In London, RS Group fell more than 6% after disclosing its own cyberattack. These are intraday figures.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "PANW",
+        "CRWD",
+        "OKTA",
+        "RS1"
+      ],
+      "tags": [
+        "cybersecurity",
+        "tech-stocks"
+      ],
+      "sources": [
+        {
+          "title": "Benzinga: CrowdStrike, Cyber Stocks Rally as Hacks Spread",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64512392/stock-market-today-cyber-stocks-add-61-billion-dow-falls"
+        },
+        {
+          "title": "CNBC: Palo Alto hits a record, shrugs off a downgrade",
+          "url": "https://cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html"
+        },
+        {
+          "title": "Yahoo Finance: RS Group flags cyber incident; shares tumble",
+          "url": "https://au.finance.yahoo.com/news/rs-group-flags-cyber-incident-080812753.html"
+        }
+      ]
+    },
+    {
+      "id": "wsb-mentions-2026-12-31",
+      "section": "markets",
+      "category": "tech-stocks",
+      "severity": "meme",
+      "confidence": "reported",
+      "title": "WSB pulse: cyber fever hits the sub as Palo Alto jumps from #42 to #7 and BlackBerry rises from the dead",
+      "summary": "SPY stays #1 with 273 mentions (+6% vs 24h ago), NVDA retakes #2 with 155 (+45%) and Micron cools off to #3 with 142 (-37%). The day's cybersecurity rally shows: Palo Alto Networks has 43 mentions (+438%), and BlackBerry leaps from #284 to #14 with 23. Palantir climbs to #6 (+124%) and Tesla from #29 to #11. The oddest climber is fuel distributor Global Partners (GLP), up from #450 to #12 on just 25 mentions, while both Alphabet tickers lose about half their chatter.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "SPY",
+        "NVDA",
+        "MU",
+        "PANW",
+        "BB",
+        "PLTR",
+        "GLP"
+      ],
+      "tags": [
+        "wsb",
+        "sentiment"
+      ],
+      "sources": [
+        {
+          "title": "ApeWisdom: r/wallstreetbets mentions, last 24h",
+          "url": "https://apewisdom.io/subreddit/wallstreetbets/"
+        }
+      ]
+    },
+    {
+      "id": "gta-vi-65-million-estimate-2026-12-29",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "GTA VI estimated at 65.4 million copies and $5.7 billion by December 28",
+      "summary": "Alinea Analytics estimates the game sold about 2.5 million copies in Christmas week alone (Dec 22-28), with revenue up 67% on the week before. The numbers cover PlayStation and Xbox and are not confirmed by Take-Two. Its last official figure was $3.79 billion in day-one retail sales.",
+      "action": "",
+      "cves": [],
+      "tickers": [
+        "TTWO"
+      ],
+      "tags": [
+        "gta-vi",
+        "rockstar",
+        "take-two",
+        "sales"
+      ],
+      "sources": [
+        {
+          "title": "Wccftech: Grand Theft Auto VI Reportedly Sold 65.4 Million Copies",
+          "url": "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/"
+        },
+        {
+          "title": "MLQ: GTA VI has sold an estimated 65.4 million copies, Alinea Analytics says",
+          "url": "https://mlq.ai/news/gta-vi-has-sold-an-estimated-654-million-copies-alinea-analytics-says/"
+        }
+      ]
+    },
+    {
+      "id": "ps-plus-game-pass-january-2027",
+      "section": "gaming",
+      "category": "platform",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "January subscriptions: PS Plus gets Ghost of Yōtei Legends and Kena; Game Pass has six dated games so far",
+      "summary": "PlayStation Plus offers Ghost of Yōtei Legends (the co-op mode, not the main game), Kena: Bridge of Spirits, Party Animals and Tails of Iron 2 from January 5 to February 1. Xbox Game Pass dates so far include Armatus (Jan 7), Stranger Than Heaven (Jan 15), Tropico 7 and Witchbrook (Jan 28), plus Frostrail from Finland's FakeFish on PC (Jan 21). Microsoft has not published its full January list yet.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "playstation-plus",
+        "game-pass",
+        "xbox",
+        "finland"
+      ],
+      "sources": [
+        {
+          "title": "Forbes: PS Plus members get part of Ghost of Yotei in January",
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/30/sony-is-giving-ps-plus-members-part-of-ghost-of-yotei-in-january-but-not-the-part-most-fans-expect/"
+        },
+        {
+          "title": "Pure Xbox: All Games Coming Soon In January 2027",
+          "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-january-2027"
+        }
+      ]
+    },
+    {
+      "id": "games-layoffs-2026-year-total",
+      "section": "gaming",
+      "category": "industry",
+      "severity": "medium",
+      "confidence": "reported",
+      "title": "Games industry lost nearly 14,000 jobs in 2026, and one forecast sees up to 20,000 in 2027",
+      "summary": "Amir Satvat's ASGC tracker counted 13,924 layoffs across 232 events in 2026, below the 2024 peak of 15,631. Its latest forecast says cuts could reach 20,000 in 2027. These are tallies and projections, not official statistics. December's closures and failures included Power Rangers developer nWay and Amsterdam-based PlayerUnknown Productions, which filed for bankruptcy.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "layoffs",
+        "industry",
+        "playerunknown-productions"
+      ],
+      "sources": [
+        {
+          "title": "Tech Insider: Games Industry Layoffs: 13,924 Across 232 Events",
+          "url": "https://tech-insider.org/games-industry-reset-2026-layoffs/"
+        },
+        {
+          "title": "PocketGamer.biz: Amir Satvat: Games industry layoffs could hit 20,000 in 2027",
+          "url": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/"
+        },
+        {
+          "title": "Game Developer: Layoffs & Studio Closures",
+          "url": "https://www.gamedeveloper.com/keyword/layoffs"
+        }
+      ]
+    },
+    {
+      "id": "gaming-roundup-2026-12-31",
+      "section": "gaming",
+      "category": "release",
+      "severity": "info",
+      "confidence": "confirmed",
+      "title": "Roundup: S.T.A.L.K.E.R. 2 teases its next chapter, Helsinki's Kokoon Games finds a publisher, Street Fighter turns 40",
+      "summary": "Ukraine's GSC Game World posted a New Year teaser for the next chapter of S.T.A.L.K.E.R. 2, without a name or date. Helsinki's Kokoon Games will release New World Trading Company on Steam in 2027 through Finnish publisher Bonus Stage. Capcom's Street Fighter 40th anniversary celebrations start on January 1.",
+      "action": "",
+      "cves": [],
+      "tags": [
+        "stalker-2",
+        "finland",
+        "street-fighter"
+      ],
+      "sources": [
+        {
+          "title": "Gaming Route: Gaming News on December 30, 2026",
+          "url": "https://gamingroute.com/gaming-news-today-december-30-2026/"
+        },
+        {
+          "title": "Neogames: Weekly News 51/26",
+          "url": "https://neogames.fi/weekly-news-51-26/"
+        }
+      ]
+    }
+  ]
+}
